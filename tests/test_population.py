@@ -185,14 +185,18 @@ def test_only_polymorphic_pathways_of_this_drug_widen_the_band():
     assert get_drug("diazepam").unknown_phenotype_log_sd({"CYP2C19": "normal"}) == 0.0
 
 
-def test_risperidone_band_matches_the_published_active_moiety_spread():
-    """The ~20-fold spread is derived from cv_cl and the phenotype mix, not tuned to this."""
+def test_risperidone_band_follows_the_population_pk_variability():
+    """cv_cl 0.49 is the between-subject CV of 9-hydroxyrisperidone clearance after CYP2D6
+    genotype and age (Eur J Clin Pharmacol 2024, n=512, Table 2); the unstated phenotype adds
+    log-SD 0.23. Together a 90 % band of about 5.5-fold. The former ~20-fold came from an
+    unsourced range. Observed steady-state Cavg CVs of 30-42 % across all phenotypes (TV-46000
+    Table 4) would give 2.6-3.7-fold, so the band is not narrower than the data."""
     from core.pk_engine import steady_state_summary
     ris = get_drug("risperidone")
     model = ris.to_pk_model(70)
     lo, hi = ris.exposure_band(model)
     span = steady_state_summary(2.0, 12, hi).cavg_ss / steady_state_summary(2.0, 12, lo).cavg_ss
-    assert 12 < span < 30, span
+    assert 4.0 < span < 7.0, span
 
 
 def test_band_moves_the_metabolite_when_it_is_part_of_the_reported_quantity():

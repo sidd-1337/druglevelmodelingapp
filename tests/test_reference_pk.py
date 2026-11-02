@@ -19,6 +19,8 @@ KNOWN_MISSES = {
                                     "the preset's trough is 19 ng/mL",
     ("paracetamol", "tmax_h", 1000): "measured curves show paracetamol from 5 minutes, so the 0.44 h lag was removed; "
                                      "ka 3.8/h was fitted together with that lag and now peaks at 0.21 h against 0.65",
+    ("risperidone", "cmax", 1): "9-hydroxyrisperidone forms only from systemic parent here, but first-pass formation "
+                                "is real (oral 9-OH:parent AUC 6 vs 3 after IV), so the early peak of the sum is 0.65x",
     ("quetiapine", "auc_inf", 25): "healthy young men after one 25 mg dose clear quetiapine at 138 L/h; the preset "
                                    "is fitted to patients at steady state (65 L/h, same study), so it predicts 2.1x",
 }

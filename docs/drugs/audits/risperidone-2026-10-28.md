@@ -8,6 +8,20 @@ no longer exist. Its feedback on the skill was folded into .claude/skills/drug-a
 one point (#7/#9, "derived means unverified") was narrowed to the project's convention
 that a plain recomputation from primary numbers can be verified, while a derivation
 that adds an assumption cannot.
+
+Resolution (2026-11-02, after the person chose to act on the findings; each checked
+against the primary document, not the audit's summary):
+- cv_cl 1.08 -> 0.49: Eur J Clin Pharmacol 2024 (PMC11393095) Table 2, BSV of
+  9-OH-risperidone CL 49 % after genotype and age, n=512. Band 19.9 -> 5.5-fold.
+- mtc 0.08 -> 0.12: AGNP alert level as reprinted in Moschny 2021 (PMC8230242) Table 1;
+  notes now give the 20-60 ng/mL range and the >40 ng/mL caution.
+- elimination.verified true -> false: the 0.80 assumes zero PM activity; notes list
+  0.80 / 0.85 (label t1/2 3 vs 20 h) / 0.92 (PMC11393095). Value unchanged.
+- New references: Health Canada Table 1.9 Cmax 9.1 ng/mL (strict known miss, 0.65)
+  and Tmax 2 h (0.98).
+- Interaction notes no longer credit the label with study names or durations it lacks.
+- README rows for risperidone updated. Not acted on: the stale strict xfail pinning
+  Cavg 0.028 (#35) and the default product (#19).
 -->
 
 # Risperidone: blind audit (drug-analysis skill, Audit mode)

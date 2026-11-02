@@ -44,7 +44,7 @@ def test_specified_reference_values():
     assert get_drug("rivotril").t_half_h == 35.0 and get_drug("rivotril").mec == 0.02
     assert get_drug("mirtazapine").t_half_h == 26.0 and get_drug("mirtazapine").mtc == 0.15
     # risperidone's t1/2 is now the PARENT's 3 h; the 21 h metabolite governs the reported sum
-    assert get_drug("risperidone").t_half_h == 3.0 and get_drug("risperidone").mtc == 0.08
+    assert get_drug("risperidone").t_half_h == 3.0 and get_drug("risperidone").mtc == 0.12
     assert get_drug("quetiapine").t_half_h == 7.0 and get_drug("quetiapine").mec == 0.1
     rit = get_drug("ritalin")
     assert (rit.t_half_h, rit.vd_l_per_kg, rit.bioavailability, rit.mec, rit.mtc) == (2.8, 3.1, 0.15, 0.005, 0.03)

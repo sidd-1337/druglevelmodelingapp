@@ -145,12 +145,15 @@ section 7.
 
 ## 6. Pharmacodynamics and therapeutic drug monitoring
 
-- **Range** *(unverified)*: AGNP 2017 therapeutic reference range 100–500 ng/mL for
-  quetiapine, as a trough, with a laboratory alert level of 1000 ng/mL. The consensus
-  full text couldn't be read in this session; the publisher blocks automated access.
-  One secondary source gives 150–500 ng/mL. An AGNP update was published in July 2026
-  (doi 10.1055/a-2860-7861) and couldn't be checked either. Read both before relying on
-  the window.
+- **Range** *(second-hand only)*: AGNP 2017 therapeutic reference range 100–500 ng/mL
+  for quetiapine, as a trough, with a laboratory alert level of 1000 ng/mL and
+  recommendation level 2. This is as reprinted in Moschny 2021, Table 1 [10]; the
+  consensus itself couldn't be read in this session, because the publisher blocks
+  automated access. One laboratory reference list gives 150–500 ng/mL. An AGNP update
+  was published in July 2026 (doi 10.1055/a-2860-7861) and couldn't be checked either.
+  Read the consensus before relying on the window.
+- **PR sampling**: when the PR tablet is taken in the evening and blood is drawn in the
+  morning, levels are about twice the trough [10].
 - **Sampling time**: the AGNP range is a trough. With IR's 7 h half-life, levels
   fluctuate about 2-fold or more within a 12 h interval, so sampling time dominates the
   result.
@@ -195,7 +198,7 @@ suggests that study missed part of the terminal phase.
 | `metabolite` | t½ 12 h; formation fraction 0.39, V 9.4 L/kg | t½ sourced; V assumed equal to the parent's, fraction solved to an AUC ratio of 0.51 | [2, 3] |
 | `protein_binding.fu` | 0.17 | sourced (83 % bound) | [1, 3] |
 | `cv_cl` | 0.33 | population-PK inter-individual CV of CL/F | [9] |
-| `mec` / `mtc` | 0.1 / 1.0 µg/mL | AGNP lower limit / laboratory alert level, unverified | §6 |
+| `mec` / `mtc` | 0.1 / 1.0 µg/mL | AGNP lower limit / laboratory alert level, second-hand | [10] |
 | default regimen | 200 mg every 12 h (PR: 400 mg every 24 h) | middle of the SPC's usual 300–450 mg/day | [3] |
 
 **Fit** (`preset_report.py quetiapine`):
@@ -230,8 +233,8 @@ suggests that study missed part of the terminal phase.
 
 ## 8. Open items
 
-- **Read the AGNP range** (2017, and the 2026 update) from the paper itself, then set
-  `mec` (100 or 150 ng/mL?) and record the source.
+- **Read the AGNP range** (2017, and the 2026 update) from the paper itself. The
+  second-hand reprint [10] supports the stored 100 ng/mL over the 150 on one laboratory list.
 - **Carbamazepine is under-predicted**: measured ×0.13 against the mechanism's ×0.30.
   The registry's carbamazepine index ratio (midazolam ×0.28, Kanefendt 2024) may
   understate induction for a high-first-pass CYP3A4 substrate. The quetiapine study also
@@ -255,3 +258,4 @@ suggests that study missed part of the terminal phase.
 7. Jensen NH et al. N-desalkylquetiapine, a potent norepinephrine reuptake inhibitor and partial 5-HT1A agonist. Neuropsychopharmacology 2008;33:2303–12 (abstract only). https://pubmed.ncbi.nlm.nih.gov/18059438/
 8. Kapur S et al. A PET study of quetiapine in schizophrenia: transiently high D2 occupancy. Arch Gen Psychiatry 2000;57:553–9 (abstract only). https://pubmed.ncbi.nlm.nih.gov/10839333/
 9. Fukushi R et al. Population pharmacokinetics of quetiapine extended-release in Japanese patients with bipolar depression. Clin Ther 2020;42:1067–76 (abstract only). https://pubmed.ncbi.nlm.nih.gov/32518042/
+10. Moschny N et al. Therapeutic drug monitoring of second- and third-generation antipsychotic drugs: influence of smoking behavior and inflammation on pharmacokinetics. Pharmaceuticals 2021;14:514, Table 1 (reprints the AGNP 2017 ranges; full text). https://pmc.ncbi.nlm.nih.gov/articles/PMC8230242/

@@ -315,6 +315,24 @@
       "note": "Health Canada Risperdal monograph Table 1.9: single 1 mg oral dose, young healthy subjects (n=8, median), risperidone + 9-hydroxyrisperidone AUC0-inf 132 ng*h/mL (Cmax 9.1 ng/mL, t1/2 17 h). Replaces cavg_ss 0.028 at 2 mg q12h, derived from a patient TDM norm (C/D 'around 7') stated in passing by a review of long-acting injectables. Inter-individual spread about 20-fold, not explained by CYP2D6."
     },
     {
+      "drug_id": "risperidone",
+      "metric": "cmax",
+      "dose_mg": 1,
+      "value": 0.0091,
+      "source": "https://pdf.hres.ca/dpd_pm/00047330.PDF",
+      "verified": true,
+      "note": "Health Canada Risperdal monograph Table 1.9: single 1 mg oral dose, young healthy subjects (n=8, age 25-35, median), risperidone + 9-hydroxyrisperidone combined Cmax 9.1 ng/mL. Known limitation: the engine forms 9-OH only from systemic parent, so the early peak is under-predicted (about 0.65) while the AUC row passes."
+    },
+    {
+      "drug_id": "risperidone",
+      "metric": "tmax_h",
+      "dose_mg": 1,
+      "value": 2.0,
+      "source": "https://pdf.hres.ca/dpd_pm/00047330.PDF",
+      "verified": true,
+      "note": "Health Canada Risperdal monograph Table 1.9: same 8 young subjects, median Tmax 2 h for risperidone + 9-hydroxyrisperidone combined."
+    },
+    {
       "drug_id": "quetiapine",
       "metric": "cavg_ss",
       "dose_mg": 300,

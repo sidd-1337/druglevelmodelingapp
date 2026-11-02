@@ -47,7 +47,7 @@
       "qualitative": false,
       "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0",
       "verified": true,
-      "note": "Risperdal label Table 18 (Saito 2005, n=12), active moiety AUC ratio 1.3 at 10 mg, 1.6 at 20 mg, 1.8 at 40 mg paroxetine. Spina 2001 (n=10, 4 weeks): +45 %, as also stated by Health Canada. onset_h is an estimate (studies used 4-week phases)."
+      "note": "US Risperdal label 7.1 Table 18: paroxetine 10/20/40 mg/day with risperidone 4 mg/day, active moiety AUC ratio 1.3/1.6/1.8 (the label names no study; the same doses and ratios are reported by Saito 2005, n=12). Spina 2001 (n=10, 4 weeks): +45 %, as also stated by Health Canada. onset_h is an estimate (studies used 4-week phases)."
     },
     {
       "victim_id": "risperidone",
@@ -59,7 +59,7 @@
       "qualitative": false,
       "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0",
       "verified": true,
-      "note": "Risperdal label Table 18 (Bondolfi 2002): active moiety AUC x1.4, Cmax x1.5 (EM 663.0/470.0). Spina 2002 (n=10, steady-state levels, 4 weeks): +75 %. onset_h is an estimate; fluoxetine accumulates over weeks."
+      "note": "US Risperdal label 7.1 Table 18: fluoxetine 20 mg/day with risperidone 2 or 3 mg b.i.d., active moiety AUC x1.4, Cmax x1.5 (the label names no study). Spina 2002 (n=10, steady-state levels, 4 weeks): +75 %. onset_h is an estimate; fluoxetine accumulates over weeks."
     },
     {
       "victim_id": "risperidone",
@@ -71,7 +71,7 @@
       "qualitative": false,
       "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0",
       "verified": true,
-      "note": "Risperdal label: carbamazepine (573 mg/day) with risperidone 3 mg b.i.d., active moiety AUC ratio 0.51, Cmax 0.55 after 3 weeks. Only the Czech SPC is qualitative. Ono 2002: 0.55 after 1 week of 400 mg/day; Spina 2000: -71 % cross-sectionally; Schoretsanitis 2016 TDM (n=21) significantly lower."
+      "note": "US Risperdal label 7.1 Table 18: carbamazepine 573 +/- 168 mg/day with risperidone 3 mg b.i.d., active moiety AUC ratio 0.51, Cmax 0.55 (the label gives no study duration). Only the Czech SPC is qualitative. Ono 2002: 0.55 after 1 week of 400 mg/day; Spina 2000: -71 % cross-sectionally; Schoretsanitis 2016 TDM (n=21) significantly lower."
     },
     {
       "victim_id": "quetiapine",

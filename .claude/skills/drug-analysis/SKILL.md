@@ -83,13 +83,24 @@ this project a wrong number before.
   steady state, where therapeutic ranges apply). Cross-check the result against an
   independent value (the label's Vd), and keep the other population's reference as a
   strict known miss.
-- **Therapeutic ranges are AGNP 2017 consensus values.** They are total plasma
-  concentrations and, unless stated otherwise, troughs. The preset's MEC is the lower
-  limit of the range. MTC is the AGNP laboratory alert level, unless a primary source
-  names a different adverse threshold for the drug. `mec` and `mtc` have no
-  `source`/`verified` fields, so no test catches an unsourced window: the `notes` must
-  cite the document, give the full range and the alert level, and say which value MTC
-  is and whether it was read in the consensus itself or second-hand.
+- **The therapeutic window comes from a named source, in this order:**
+  1. *Psychotropic drugs:* the AGNP consensus (2017, or its 2026 update). Its ranges
+     are total plasma concentrations and, unless stated otherwise, troughs. MEC is the
+     lower limit of the range. MTC is the laboratory alert level, unless a primary
+     source names a different adverse threshold for the drug.
+  2. *Other drugs:* therapeutic or toxic concentrations the SPC or label states (for
+     example lithium's serum levels), then a named TDM consensus or guideline for the
+     class (anti-epileptics, antibiotics, cardiovascular), then an original study that
+     defines a concentration–effect or concentration–toxicity threshold.
+  3. *None of these:* the monograph says no sourced range exists, and the `notes`
+     mark the window as illustrative and say how its numbers were chosen.
+
+  `mec` and `mtc` have no `source`/`verified` fields, so no test catches an unsourced
+  window. The `notes` must cite the document (URL), give the full range and any alert
+  level, say which value MTC is, and say whether it was read in the primary itself or
+  second-hand. A peer-reviewed paper that reprints the AGNP table (e.g. Moschny 2021,
+  PMC8230242, Table 1, for antipsychotics) is a better second-hand source than a
+  laboratory's reference list.
 - **Units:** `drugs.json` concentrations in µg/mL (= mg/L). Divide ng/mL by 1000. AUC is
   in µg·h/mL.
 
@@ -111,6 +122,10 @@ product, `jeDodavka` and `dokumenty[]`. The entry with `typDokumentu` "SPC" has 
 for `GET .../v1/dokumenty/<id>` (a PDF). One SPC usually covers every strength of a
 product. Prefer a supplied product whose SPC section 5.2 is complete; the originator's
 often is, so check it when a generic's is thin.
+
+SPCs and Health Canada monographs are PDFs. `pypdf` is not in `requirements.txt`, so
+run `pip install pypdf` first and extract text with `pypdf.PdfReader`, as
+`scripts/spc_check.py` does.
 
 Before changing anything, run `pytest -q` once and note what already fails. Live SÚKL
 tests can fail on data drift that has nothing to do with your change.
@@ -215,9 +230,11 @@ and every reference row and curve for the drug with its fold error.
 Follow `references/app-data.md` file by file. At minimum: `data/drugs.json`, one or
 more exposure references in `data/reference_pk.json` (a test requires one per preset),
 `data/pd_effects.json`, the SÚKL maps in `core/sukl_client.py`, and a test in
-`tests/test_drug_database.py`. Add `data/interactions.json` rows for measured pairs
-whose perpetrator is already in `data/enzymes.json`, and a curve in
-`data/reference_curves/` when a primary prints a mean table.
+`tests/test_drug_database.py`. Add a `data/interactions.json` row for every measured
+pair. Use the registry perpetrator's name from `data/enzymes.json` when the study used
+that regimen, and otherwise a name stating the dose actually given (see
+`references/app-data.md`). Add a curve in `data/reference_curves/` when a primary prints
+a mean table.
 
 ### 7. Verify
 
