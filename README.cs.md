@@ -6,7 +6,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-15.5-000000?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.54+-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Testy](https://img.shields.io/badge/Pytest-109%20passed-success?logo=pytest&logoColor=white)](tests/)
+[![Testy](https://github.com/sidd-1337/druglevelmodelingapp/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sidd-1337/druglevelmodelingapp/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Otevřená platforma pro farmakokinetické simulace a lékový přehled postavená pro zdravotnické inženýry, farmakology, lékaře i edukaci pacientů. Systém implementuje exaktní jednokompartmentové farmakokinetické modely s perorální absorpcí (Batemanova funkce), nitrožilním bolusem (IV), intranazálním (šňupání) a inhalačním (kouření) podáním, analýzu kumulace v ustáleném stavu (*steady-state*), simulaci vynechané dávky (*missed dose*) a terapeutické monitorování hladin léčiv (TDM).
@@ -176,7 +176,7 @@ druglevelmodelingapp/
 │   └── i18n.py                 # Lokalizace rozhraní (čeština, angličtina)
 ├── data/
 │   └── drugs.json              # Validované klinické farmakokinetické presety
-├── tests/                      # Sada 109 automatizovaných testů
+├── tests/                      # Sada 114 automatizovaných testů
 ├── docker-compose.yml          # Konfigurace vícekontejnerového prostředí
 ├── Dockerfile                  # Kontejner pro Streamlit
 ├── Dockerfile.backend          # Kontejner pro FastAPI
@@ -304,7 +304,7 @@ Aplikace obsahuje přednastavené a validované parametry v [`data/drugs.json`](
 
 ## Testování a verifikace
 
-Testovací sada pokrývá matematické vzorce, porovnání s numerickými ODE řešiči, extrakci dat SÚKL i REST API v rámci 109 testů:
+Testovací sada pokrývá matematické vzorce, porovnání s numerickými ODE řešiči, extrakci dat SÚKL i REST API v rámci 114 testů:
 
 ```bash
 # Spuštění testovací sady
