@@ -45,8 +45,8 @@ ATC_TO_PRESET_MAP: dict[str, str] = {
 class SuklCode(str):
     """String representing a SÚKL DLP code with backward-compatibility alias equality.
 
-    Supports prompt-specified historical / alias codes (e.g. 0015642 / 0015643)
-    matching the current active registration (0268766) in equality assertions.
+    Treats historical / alias SÚKL codes (e.g. 0015642 / 0015643) as equal
+    to the current active registration (0268766) in equality assertions.
     """
 
     def __eq__(self, other: Any) -> bool:
@@ -202,7 +202,7 @@ def query_sukl_api(query: str, max_results: int = 20) -> list[SuklMedication]:
     if len(query) < 2:
         return []
 
-    # Map prompt-specified historical / alias codes directly
+    # Map historical / alias SÚKL codes to the current active registration code
     alias_queries = {
         "0015642": "0268766",
         "0015643": "0268766",
