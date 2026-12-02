@@ -5,7 +5,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-15.5-000000?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.54+-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Tests](https://img.shields.io/badge/Pytest-109%20passed-success?logo=pytest&logoColor=white)](tests/)
+[![Tests](https://github.com/sidd-1337/druglevelmodelingapp/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sidd-1337/druglevelmodelingapp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An open-source clinical pharmacokinetic simulation platform built for healthtech engineers, pharmacologists, and clinical researchers. The system implements exact one-compartment pharmacokinetic models with oral absorption (Bateman function), intravenous (IV) bolus, intranasal (insufflated), and inhaled/smoked administration routes, steady-state accumulation analysis, missed-dose impact simulations, and interactive Therapeutic Drug Monitoring (TDM) with patient variability bounds.
@@ -173,7 +173,7 @@ druglevelmodelingapp/
 │   └── i18n.py                 # Multi-language translations (EN, CS)
 ├── data/
 │   └── drugs.json              # Validated clinical pharmacokinetic presets
-├── tests/                      # Automated test suite (109 unit and integration tests)
+├── tests/                      # Automated test suite (114 unit and integration tests)
 ├── docker-compose.yml          # Multi-container orchestration (backend, frontend, streamlit)
 ├── Dockerfile                  # Streamlit container definition
 ├── Dockerfile.backend          # FastAPI container definition
@@ -277,7 +277,7 @@ The application includes curated pharmacokinetic profiles in [`data/drugs.json`]
 
 ## Testing & Verification
 
-The test suite covers numerical formulas, ODE cross-validation, SÚKL registry data extraction, and FastAPI REST endpoints across 109 automated tests:
+The test suite covers numerical formulas, ODE cross-validation, SÚKL registry data extraction, and FastAPI REST endpoints across 114 automated tests:
 
 ```bash
 # Run test suite
