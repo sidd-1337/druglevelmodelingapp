@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "5e76e561bfa783dae706",
+  "position": {
+    "x": 1140,
+    "y": 16,
+    "z": 3000,
+    "height": 84,
+    "width": 124,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_vydeje"
+                    }
+                  },
+                  "Property": "hrazeno"
+                }
+              },
+              "queryRef": "fact_vydeje.hrazeno",
+              "nativeQueryRef": "hrazeno",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Hrazeno'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+model Model
+	culture: cs-CZ
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: cs-CZ
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["dim_datum","dim_atc","dim_drzitel","dim_pripravek","fact_vydeje","fact_hlaseni","fact_registr","SlozkaDat"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_datum
+ref table dim_atc
+ref table dim_drzitel
+ref table dim_pripravek
+ref table fact_vydeje
+ref table fact_hlaseni
+ref table fact_registr
+
+ref cultureInfo cs-CZ
+

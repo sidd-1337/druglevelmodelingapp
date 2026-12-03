@@ -1,0 +1,7127 @@
+cultureInfo cs-CZ
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "dim_datum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim datum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_datum": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.datum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "datum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_datum.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.ctvrtleti": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "ctvrtleti"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ctvrtleti": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.ctvrtleti_popis": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "ctvrtleti_popis"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ctvrtleti popis": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ctvrtleti_popis": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.mesic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "mesic"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mesic": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.mesic_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "mesic_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mesic nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mesic_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.rok_mesic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "rok_mesic"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok mesic": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rok_mesic": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.rok_mesic_cislo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "rok_mesic_cislo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "rok mesic cislo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rok_mesic_cislo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.zacatek_mesice": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "zacatek_mesice"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zacatek mesice": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zacatek_mesice": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_datum.den": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "den"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "den": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sett": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "warren": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hole": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "lair": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "retreat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "burrow": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "run": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "earth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cave": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.den_v_tydnu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "den_v_tydnu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "den v tydnu": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "den_v_tydnu": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "sett v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "warren v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "hole v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "lair v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "retreat v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "burrow v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "run v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "earth v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "nest v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "cave v tydnu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.den_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "den_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "den nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "den_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.je_vikend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "ConceptualProperty": "je_vikend"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "je vikend": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "je_vikend": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.kalendář": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "Hierarchy": "Kalendář"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kalendář": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.kalendář.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "Hierarchy": "Kalendář",
+			          "HierarchyLevel": "rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.kalendář.ctvrtleti_popis": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "Hierarchy": "Kalendář",
+			          "HierarchyLevel": "ctvrtleti_popis"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ctvrtleti popis": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ctvrtleti_popis": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_datum.kalendář.rok_mesic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_datum",
+			          "Hierarchy": "Kalendář",
+			          "HierarchyLevel": "rok_mesic"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok mesic": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rok_mesic": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim atc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_atc": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.uroven": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "uroven"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "uroven": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_1_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc1_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 1 kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc1_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_1_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc1_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 1 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc1_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_2_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc2_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 2 kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc2_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_2_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc2_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 2 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc2_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_3_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc3_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 3 kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc3_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_3_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc3_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 3 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc3_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_4_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc4_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 4 kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc4_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_4_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc4_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 4 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc4_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.atc_5_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "atc5_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 5 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc5_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.zdroj": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "ConceptualProperty": "zdroj"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zdroj": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.ATC_hierarchie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "Hierarchy": "ATC hierarchie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ATC hierarchie": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.ATC_hierarchie.atc_1_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "Hierarchy": "ATC hierarchie",
+			          "HierarchyLevel": "atc1_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 1 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc1_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.ATC_hierarchie.atc_2_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "Hierarchy": "ATC hierarchie",
+			          "HierarchyLevel": "atc2_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 2 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc2_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.ATC_hierarchie.atc_3_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "Hierarchy": "ATC hierarchie",
+			          "HierarchyLevel": "atc3_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 3 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc3_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.ATC_hierarchie.atc_4_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "Hierarchy": "ATC hierarchie",
+			          "HierarchyLevel": "atc4_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 4 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc4_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_atc.ATC_hierarchie.atc_5_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_atc",
+			          "Hierarchy": "ATC hierarchie",
+			          "HierarchyLevel": "atc5_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 5 nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc5_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_drzitel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_drzitel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim drzitel": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_drzitel": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_drzitel.drzitel_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_drzitel",
+			          "ConceptualProperty": "drzitel_key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "drzitel key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drzitel_key": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "drzitel solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "dim_drzitel.drzitel_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_drzitel",
+			          "ConceptualProperty": "drzitel_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "drzitel kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drzitel_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_drzitel.drzitel_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_drzitel",
+			          "ConceptualProperty": "drzitel_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "drzitel nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drzitel_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Držitel": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_drzitel.zeme_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_drzitel",
+			          "ConceptualProperty": "zeme_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zeme kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zeme_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_drzitel.zeme_nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_drzitel",
+			          "ConceptualProperty": "zeme_nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zeme nazev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zeme_nazev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Země": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_drzitel.zdroj": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_drzitel",
+			          "ConceptualProperty": "zdroj"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zdroj": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim pripravek": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_pripravek": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.kod_sukl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "kod_sukl"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kod sukl": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kod_sukl": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.nazev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "nazev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nazev": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.doplnek": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "doplnek"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "doplnek": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.nazev_plny": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "nazev_plny"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nazev plny": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nazev_plny": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.sila": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "sila"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sila": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.forma_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "forma_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "forma kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "forma_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.cesta_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "cesta_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cesta kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cesta_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.atc_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "atc_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "atc kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.drzitel_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "drzitel_key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "drzitel key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drzitel_key": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "drzitel solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.stav_registrace_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "stav_registrace_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stav registrace kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "stav_registrace_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.stav_registrace": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "stav_registrace"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stav registrace": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "stav_registrace": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.zpusob_vydeje_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "zpusob_vydeje_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zpusob vydeje kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zpusob_vydeje_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.zpusob_vydeje": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "zpusob_vydeje"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zpusob vydeje": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zpusob_vydeje": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.je_dodavan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "je_dodavan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "je dodavan": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "je_dodavan": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.stav_dodavek": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "stav_dodavek"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stav dodavek": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "stav_dodavek": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.je_v_dlp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "je_v_dlp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "je v dlp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "je_v_dlp": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pripravek.zdroj": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pripravek",
+			          "ConceptualProperty": "zdroj"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zdroj": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact vydeje": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fact_vydeje": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.datum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "datum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "datum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_vydeje.kod_sukl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "kod_sukl"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kod sukl": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kod_sukl": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.atc_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "atc_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "atc kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.drzitel_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "drzitel_key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "drzitel key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drzitel_key": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "drzitel solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.typ_vydeje": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "typ_vydeje"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "typ vydeje": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "typ_vydeje": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.hrazeno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "hrazeno"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hrazeno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.pocet_baleni": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "pocet_baleni"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pocet baleni": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pocet_baleni": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.cena_nakupni_bez_dph": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "cena_nakupni_bez_dph"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cena nakupni bez dph": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cena_nakupni_bez_dph": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.cena_konecna_s_dph": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "cena_konecna_s_dph"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cena konecna s dph": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cena_konecna_s_dph": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.ddd_na_baleni": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "ddd_na_baleni"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ddd na baleni": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ddd_na_baleni": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.hodnota_konecna_kc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "hodnota_konecna_kc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "hodnota konecna kc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hodnota_konecna_kc": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.hodnota_nakupni_kc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "hodnota_nakupni_kc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "hodnota nakupni kc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hodnota_nakupni_kc": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.pocet_ddd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "pocet_ddd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pocet ddd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pocet_ddd": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.vydaná_balení": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Vydaná balení"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vydaná balení": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.hodnota_výdejů_kč": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Hodnota výdejů Kč"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hodnota výdejů kč": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.průměrná_cena_za_balení_kč": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Průměrná cena za balení Kč"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "průměrná cena za balení kč": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.podíl_ATC_skupiny_na_výdejích": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Podíl ATC skupiny na výdejích"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "podíl ATC skupiny na výdejích": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.vydaná_balení_loni": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Vydaná balení loni"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vydaná balení loni": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.vydaná_balení_meziročně_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Vydaná balení meziročně %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vydaná balení meziročně %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "vydaná balení meziročně percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "vydaná balení meziročně pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.vydaná_balení_od_začátku_roku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Vydaná balení od začátku roku"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vydaná balení od začátku roku": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_vydeje.vydaná_balení_klouzavý_průměr_3M": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_vydeje",
+			          "ConceptualProperty": "Vydaná balení klouzavý průměr 3M"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vydaná balení klouzavý průměr 3M": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact hlaseni": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fact_hlaseni": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.hlaseni_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "hlaseni_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "hlaseni id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hlaseni_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "hlaseni identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "hlaseni identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "hlaseni identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "hlaseni credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.datum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "datum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "datum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_hlaseni.datum_hlaseni": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "datum_hlaseni"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datum hlaseni": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum_hlaseni": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_hlaseni.kod_sukl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "kod_sukl"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kod sukl": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kod_sukl": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.atc_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "atc_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "atc kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.drzitel_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "drzitel_key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "drzitel key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drzitel_key": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "drzitel solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.typ_oznameni": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "typ_oznameni"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "typ oznameni": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "typ_oznameni": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.duvod_skupina": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "duvod_skupina"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "duvod skupina": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "duvod_skupina": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.duvod_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "duvod_text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "duvod text": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "duvod_text": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "duvod manuscript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "duvod transcript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "duvod typescript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "duvod edition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "duvod version": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "duvod writing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "duvod script": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "duvod copy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "duvod schoolbook": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "duvod reader": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.ma_nahradu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "ma_nahradu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ma nahradu": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ma_nahradu": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.termin_obnoveni": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "termin_obnoveni"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "termin obnoveni": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "termin_obnoveni": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_hlaseni.je_zacatek_vypadku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "je_zacatek_vypadku"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "je zacatek vypadku": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "je_zacatek_vypadku": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.datum_konce_vypadku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "datum_konce_vypadku"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datum konce vypadku": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum_konce_vypadku": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_hlaseni.delka_vypadku_dny": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "delka_vypadku_dny"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "delka vypadku dny": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "delka_vypadku_dny": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.zpozdeni_hlaseni_dny": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "zpozdeni_hlaseni_dny"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zpozdeni hlaseni dny": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zpozdeni_hlaseni_dny": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.je_budouci": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "je_budouci"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "je budouci": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "je_budouci": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.počet_výpadků": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "Počet výpadků"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "počet výpadků": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_hlaseni.průměrná_délka_výpadku_dny": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_hlaseni",
+			          "ConceptualProperty": "Průměrná délka výpadku (dny)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "průměrná délka výpadku (dny)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "průměrná délka výpadku": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact registr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fact_registr": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.datum_snimku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "datum_snimku"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datum snimku": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum_snimku": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_registr.kod_sukl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "kod_sukl"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kod sukl": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kod_sukl": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.atc_kod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "atc_kod"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "atc kod": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc_kod": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.drzitel_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "drzitel_key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "drzitel key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drzitel_key": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "drzitel solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "drzitel answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "drzitel source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.je_dodavan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "je_dodavan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "je dodavan": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "je_dodavan": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.balení_v_registru": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "Balení v registru"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "balení v registru": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.počet_držitelů": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "Počet držitelů"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "počet držitelů": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.dodávaná_balení": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "Dodávaná balení"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dodávaná balení": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.podíl_dodávaných_balení": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "Podíl dodávaných balení"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "podíl dodávaných balení": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_registr.aktuálně_přerušená_balení": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_registr",
+			          "ConceptualProperty": "Aktuálně přerušená balení"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aktuálně přerušená balení": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "dim_atc_ATC_hierarchie_atc_4_nazev_has_dim_atc_ATC_hierarchie_atc_5_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie.atc_4_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_5_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_5_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_5_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_4_nazevs_have_atc_5_nazevs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_5_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_5_nazevs_have_atc_4_nazevs"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_5_nazev"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_5_nazevs_are_in_atc_4_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_atc_3_nazev_has_dim_atc_ATC_hierarchie_atc_4_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie.atc_3_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_4_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_3_nazevs_have_atc_4_nazevs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_4_nazevs_have_atc_3_nazevs"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_4_nazevs_are_in_atc_3_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_atc_2_nazev_has_dim_atc_ATC_hierarchie_atc_3_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie.atc_2_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_3_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_2_nazevs_have_atc_3_nazevs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_3_nazevs_have_atc_2_nazevs"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_3_nazevs_are_in_atc_2_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_atc_1_nazev_has_dim_atc_ATC_hierarchie_atc_2_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie.atc_1_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_1_nazev"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_2_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_1_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_1_nazevs_have_atc_2_nazevs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_1_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_2_nazevs_have_atc_1_nazevs"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_1_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "atc_2_nazevs_are_in_atc_1_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_has_atc_5_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_5_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_5_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_5_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ATC_hierarchies_have_atc_5_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_has_atc_4_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_4_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_4_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ATC_hierarchies_have_atc_4_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_has_atc_3_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_3_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_3_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ATC_hierarchies_have_atc_3_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_has_atc_2_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_2_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_2_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ATC_hierarchies_have_atc_2_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_ATC_hierarchie_has_atc_1_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc.ATC_hierarchie": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie.atc_1_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie.atc_1_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc.ATC_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie.atc_1_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ATC_hierarchies_have_atc_1_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_datum_kalendář_ctvrtleti_popis_has_dim_datum_kalendář_rok_mesic": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum.kalendář.ctvrtleti_popis": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář.ctvrtleti_popis"
+			          }
+			        },
+			        "dim_datum.kalendář.rok_mesic": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář.rok_mesic"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář.ctvrtleti_popis"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář.rok_mesic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ctvrtleti_popises_have_rok_mesics"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář.rok_mesic"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář.ctvrtleti_popis"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "rok_mesics_have_ctvrtleti_popises"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář.rok_mesic"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_datum.kalendář.ctvrtleti_popis"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "rok_mesics_are_in_ctvrtleti_popises"
+			        }
+			      ]
+			    },
+			    "dim_datum_kalendář_rok_has_dim_datum_kalendář_ctvrtleti_popis": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum.kalendář.rok": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář.rok"
+			          }
+			        },
+			        "dim_datum.kalendář.ctvrtleti_popis": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář.ctvrtleti_popis"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář.rok"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář.ctvrtleti_popis"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "roks_have_ctvrtleti_popises"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář.ctvrtleti_popis"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář.rok"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ctvrtleti_popises_have_roks"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář.ctvrtleti_popis"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_datum.kalendář.rok"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ctvrtleti_popises_are_in_roks"
+			        }
+			      ]
+			    },
+			    "dim_datum_kalendář_has_rok_mesic": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum.kalendář": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář"
+			          }
+			        },
+			        "dim_datum.kalendář.rok_mesic": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář.rok_mesic"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář.rok_mesic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "kalendář_have_rok_mesics"
+			        }
+			      ]
+			    },
+			    "dim_datum_kalendář_has_ctvrtleti_popis": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum.kalendář": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář"
+			          }
+			        },
+			        "dim_datum.kalendář.ctvrtleti_popis": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář.ctvrtleti_popis"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář.ctvrtleti_popis"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "kalendář_have_ctvrtleti_popises"
+			        }
+			      ]
+			    },
+			    "dim_datum_kalendář_has_rok": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum.kalendář": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář"
+			          }
+			        },
+			        "dim_datum.kalendář.rok": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář.rok"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum.kalendář"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář.rok"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "kalendář_have_roks"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_dim_drzitel": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_dim_drzitels"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "fact_registr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_fact_registrs"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_dim_atc": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "dim_atc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_dim_atcs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "fact_registr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_fact_registrs"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_dim_pripravek": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_dim_pripraveks"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "fact_registr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_fact_registrs"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_dim_drzitel": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_dim_drzitels"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_fact_hlasenis"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_dim_atc": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "dim_atc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_dim_atcs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_fact_hlasenis"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_dim_pripravek": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_dim_pripraveks"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_fact_hlasenis"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_dim_datum": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "dim_datum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_dim_data"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_fact_hlasenis"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_dim_drzitel": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_dim_drzitels"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_fact_vydejes"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_dim_atc": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "dim_atc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_dim_atcs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_fact_vydejes"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_dim_pripravek": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_dim_pripraveks"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_fact_vydejes"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_dim_datum": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "dim_datum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_dim_data"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_fact_vydejes"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_aktuálně_přerušená_balení": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "fact_registr.aktuálně_přerušená_balení": {
+			          "Target": {
+			            "Entity": "fact_registr.aktuálně_přerušená_balení"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "fact_registr.aktuálně_přerušená_balení"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_aktuálně_přerušená_balení"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_podíl_dodávaných_balení": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "fact_registr.podíl_dodávaných_balení": {
+			          "Target": {
+			            "Entity": "fact_registr.podíl_dodávaných_balení"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "fact_registr.podíl_dodávaných_balení"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_podíl_dodávaných_balení"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_dodávaná_balení": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "fact_registr.dodávaná_balení": {
+			          "Target": {
+			            "Entity": "fact_registr.dodávaná_balení"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "fact_registr.dodávaná_balení"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_dodávaná_balení"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_počet_držitelů": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "fact_registr.počet_držitelů": {
+			          "Target": {
+			            "Entity": "fact_registr.počet_držitelů"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "fact_registr.počet_držitelů"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_počet_držitelů"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_balení_v_registru": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "fact_registr.balení_v_registru": {
+			          "Target": {
+			            "Entity": "fact_registr.balení_v_registru"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "fact_registr.balení_v_registru"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_balení_v_registru"
+			        }
+			      ]
+			    },
+			    "fact_registr_has_datum_snimku": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_registr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_registr": {
+			          "Target": {
+			            "Entity": "fact_registr"
+			          }
+			        },
+			        "fact_registr.datum_snimku": {
+			          "Target": {
+			            "Entity": "fact_registr.datum_snimku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_registr"
+			            },
+			            "Object": {
+			              "Role": "fact_registr.datum_snimku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_registrs_have_datum_snimkus"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_průměrná_délka_výpadku_dny": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.průměrná_délka_výpadku_dny": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.průměrná_délka_výpadku_dny"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.průměrná_délka_výpadku_dny"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_průměrná_délka_výpadku_dny"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_počet_výpadků": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.počet_výpadků": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.počet_výpadků"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.počet_výpadků"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_počet_výpadků"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_je_budouci": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.je_budouci": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.je_budouci"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.je_budouci"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_je_budoucis"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_zpozdeni_hlaseni_dny": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.zpozdeni_hlaseni_dny": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.zpozdeni_hlaseni_dny"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.zpozdeni_hlaseni_dny"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_zpozdeni_hlaseni_dnies"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_datum_konce_vypadku": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.datum_konce_vypadku": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.datum_konce_vypadku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.datum_konce_vypadku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_datum_konce_vypadkus"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_je_zacatek_vypadku": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.je_zacatek_vypadku": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.je_zacatek_vypadku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.je_zacatek_vypadku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_je_zacatek_vypadkus"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_termin_obnoveni": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.termin_obnoveni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.termin_obnoveni"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.termin_obnoveni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_termin_obnovenis"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_ma_nahradu": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.ma_nahradu": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.ma_nahradu"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.ma_nahradu"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_ma_nahradus"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_duvod_text": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.duvod_text": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.duvod_text"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.duvod_text"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_duvod_texts"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_duvod_skupina": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.duvod_skupina": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.duvod_skupina"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.duvod_skupina"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_duvod_skupinas"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_typ_oznameni": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.typ_oznameni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.typ_oznameni"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.typ_oznameni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_typ_oznamenis"
+			        }
+			      ]
+			    },
+			    "fact_hlaseni_has_datum_hlaseni": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_hlaseni"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni"
+			          }
+			        },
+			        "fact_hlaseni.datum_hlaseni": {
+			          "Target": {
+			            "Entity": "fact_hlaseni.datum_hlaseni"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_hlaseni"
+			            },
+			            "Object": {
+			              "Role": "fact_hlaseni.datum_hlaseni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_hlasenis_have_datum_hlasenis"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_vydaná_balení_klouzavý_průměr_3M": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.vydaná_balení_klouzavý_průměr_3M": {
+			          "Target": {
+			            "Entity": "fact_vydeje.vydaná_balení_klouzavý_průměr_3M"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.vydaná_balení_klouzavý_průměr_3M"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_vydaná_balení_klouzavý_průměr_3M"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_fact_vydeje_vydaná_balení_klouzavý_průměr_3M": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "fact_vydeje.vydaná_balení_klouzavý_průměr_3M": {
+			          "Target": {
+			            "Entity": "fact_vydeje.vydaná_balení_klouzavý_průměr_3M"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.vydaná_balení_klouzavý_průměr_3M"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_vydaná_balení_klouzavý_průměr_3M"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_vydaná_balení_od_začátku_roku": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.vydaná_balení_od_začátku_roku": {
+			          "Target": {
+			            "Entity": "fact_vydeje.vydaná_balení_od_začátku_roku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.vydaná_balení_od_začátku_roku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_vydaná_balení_od_začátku_roku"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_fact_vydeje_vydaná_balení_od_začátku_roku": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "fact_vydeje.vydaná_balení_od_začátku_roku": {
+			          "Target": {
+			            "Entity": "fact_vydeje.vydaná_balení_od_začátku_roku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.vydaná_balení_od_začátku_roku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_vydaná_balení_od_začátku_roku"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_vydaná_balení_meziročně_": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.vydaná_balení_meziročně_": {
+			          "Target": {
+			            "Entity": "fact_vydeje.vydaná_balení_meziročně_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.vydaná_balení_meziročně_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_vydaná_balení_meziročně_"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_vydaná_balení_loni": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.vydaná_balení_loni": {
+			          "Target": {
+			            "Entity": "fact_vydeje.vydaná_balení_loni"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.vydaná_balení_loni"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_vydaná_balení_loni"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_podíl_ATC_skupiny_na_výdejích": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.podíl_ATC_skupiny_na_výdejích": {
+			          "Target": {
+			            "Entity": "fact_vydeje.podíl_ATC_skupiny_na_výdejích"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.podíl_ATC_skupiny_na_výdejích"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_podíl_ATC_skupiny_na_výdejích"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_průměrná_cena_za_balení_kč": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.průměrná_cena_za_balení_kč": {
+			          "Target": {
+			            "Entity": "fact_vydeje.průměrná_cena_za_balení_kč"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.průměrná_cena_za_balení_kč"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_průměrná_cena_za_balení_kč"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_hodnota_výdejů_kč": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.hodnota_výdejů_kč": {
+			          "Target": {
+			            "Entity": "fact_vydeje.hodnota_výdejů_kč"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.hodnota_výdejů_kč"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_hodnota_výdejů_kč"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_vydaná_balení": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.vydaná_balení": {
+			          "Target": {
+			            "Entity": "fact_vydeje.vydaná_balení"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.vydaná_balení"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_vydaná_balení"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_hrazeno": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.hrazeno": {
+			          "Target": {
+			            "Entity": "fact_vydeje.hrazeno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.hrazeno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_hrazenos"
+			        }
+			      ]
+			    },
+			    "fact_vydeje_has_typ_vydeje": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_vydeje"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje"
+			          }
+			        },
+			        "fact_vydeje.typ_vydeje": {
+			          "Target": {
+			            "Entity": "fact_vydeje.typ_vydeje"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_vydeje"
+			            },
+			            "Object": {
+			              "Role": "fact_vydeje.typ_vydeje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_vydejes_have_typ_vydejes"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_zdroj": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.zdroj": {
+			          "Target": {
+			            "Entity": "dim_pripravek.zdroj"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.zdroj"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_zdrojs"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_je_v_dlp": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.je_v_dlp": {
+			          "Target": {
+			            "Entity": "dim_pripravek.je_v_dlp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.je_v_dlp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_je_v_dlp"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_stav_dodavek": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.stav_dodavek": {
+			          "Target": {
+			            "Entity": "dim_pripravek.stav_dodavek"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.stav_dodavek"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_stav_dodaveks"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_je_dodavan": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.je_dodavan": {
+			          "Target": {
+			            "Entity": "dim_pripravek.je_dodavan"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.je_dodavan"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_je_dodavans"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_zpusob_vydeje": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.zpusob_vydeje": {
+			          "Target": {
+			            "Entity": "dim_pripravek.zpusob_vydeje"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.zpusob_vydeje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_zpusob_vydejes"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_zpusob_vydeje_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.zpusob_vydeje_kod": {
+			          "Target": {
+			            "Entity": "dim_pripravek.zpusob_vydeje_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.zpusob_vydeje_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_zpusob_vydeje_kods"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_stav_registrace": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.stav_registrace": {
+			          "Target": {
+			            "Entity": "dim_pripravek.stav_registrace"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.stav_registrace"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_stav_registraces"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_stav_registrace_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.stav_registrace_kod": {
+			          "Target": {
+			            "Entity": "dim_pripravek.stav_registrace_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.stav_registrace_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_stav_registrace_kods"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_cesta_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.cesta_kod": {
+			          "Target": {
+			            "Entity": "dim_pripravek.cesta_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.cesta_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_cesta_kods"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_forma_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.forma_kod": {
+			          "Target": {
+			            "Entity": "dim_pripravek.forma_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.forma_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_forma_kods"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_sila": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.sila": {
+			          "Target": {
+			            "Entity": "dim_pripravek.sila"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.sila"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_silas"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_nazev_plny": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.nazev_plny": {
+			          "Target": {
+			            "Entity": "dim_pripravek.nazev_plny"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.nazev_plny"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_nazev_plnies"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_doplnek": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.doplnek": {
+			          "Target": {
+			            "Entity": "dim_pripravek.doplnek"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.doplnek"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_doplneks"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.nazev": {
+			          "Target": {
+			            "Entity": "dim_pripravek.nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_pripravek_has_kod_sukl": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pripravek"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pripravek": {
+			          "Target": {
+			            "Entity": "dim_pripravek"
+			          }
+			        },
+			        "dim_pripravek.kod_sukl": {
+			          "Target": {
+			            "Entity": "dim_pripravek.kod_sukl"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pripravek"
+			            },
+			            "Object": {
+			              "Role": "dim_pripravek.kod_sukl"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pripraveks_have_kod_sukls"
+			        }
+			      ]
+			    },
+			    "dim_drzitel_has_zdroj": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_drzitel"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        },
+			        "dim_drzitel.zdroj": {
+			          "Target": {
+			            "Entity": "dim_drzitel.zdroj"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel.zdroj"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_zdrojs"
+			        }
+			      ]
+			    },
+			    "dim_drzitel_has_zeme_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_drzitel"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        },
+			        "dim_drzitel.zeme_nazev": {
+			          "Target": {
+			            "Entity": "dim_drzitel.zeme_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel.zeme_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_zeme_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_drzitel_has_zeme_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_drzitel"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        },
+			        "dim_drzitel.zeme_kod": {
+			          "Target": {
+			            "Entity": "dim_drzitel.zeme_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel.zeme_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_zeme_kods"
+			        }
+			      ]
+			    },
+			    "dim_drzitel_has_drzitel_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_drzitel"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        },
+			        "dim_drzitel.drzitel_nazev": {
+			          "Target": {
+			            "Entity": "dim_drzitel.drzitel_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel.drzitel_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_drzitel_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_drzitel_has_drzitel_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_drzitel"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_drzitel": {
+			          "Target": {
+			            "Entity": "dim_drzitel"
+			          }
+			        },
+			        "dim_drzitel.drzitel_kod": {
+			          "Target": {
+			            "Entity": "dim_drzitel.drzitel_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_drzitel"
+			            },
+			            "Object": {
+			              "Role": "dim_drzitel.drzitel_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_drzitels_have_drzitel_kods"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_ATC_hierarchie": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.ATC_hierarchie": {
+			          "Target": {
+			            "Entity": "dim_atc.ATC_hierarchie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.ATC_hierarchie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_ATC_hierarchies"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_zdroj": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.zdroj": {
+			          "Target": {
+			            "Entity": "dim_atc.zdroj"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.zdroj"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_zdrojs"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_5_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_5_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_5_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_5_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_5_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_4_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_4_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_4_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_4_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_4_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_4_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_4_kod": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_4_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_4_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_4_kods"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_3_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_3_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_3_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_3_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_3_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_3_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_3_kod": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_3_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_3_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_3_kods"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_2_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_2_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_2_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_2_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_2_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_2_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_2_kod": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_2_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_2_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_2_kods"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_1_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_1_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_1_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_1_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_1_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_1_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_1_kod": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_1_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_1_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_1_kods"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_uroven": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.uroven": {
+			          "Target": {
+			            "Entity": "dim_atc.uroven"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.uroven"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_urovens"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_nazev": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_atc_has_atc_kod": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_atc"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_atc": {
+			          "Target": {
+			            "Entity": "dim_atc"
+			          }
+			        },
+			        "dim_atc.atc_kod": {
+			          "Target": {
+			            "Entity": "dim_atc.atc_kod"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_atc"
+			            },
+			            "Object": {
+			              "Role": "dim_atc.atc_kod"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_atcs_have_atc_kods"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_kalendář": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.kalendář": {
+			          "Target": {
+			            "Entity": "dim_datum.kalendář"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.kalendář"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_kalendář"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_je_vikend": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.je_vikend": {
+			          "Target": {
+			            "Entity": "dim_datum.je_vikend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.je_vikend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_je_vikends"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_den_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.den_nazev": {
+			          "Target": {
+			            "Entity": "dim_datum.den_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.den_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_den_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_den": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.den": {
+			          "Target": {
+			            "Entity": "dim_datum.den"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.den"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_dens"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_zacatek_mesice": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.zacatek_mesice": {
+			          "Target": {
+			            "Entity": "dim_datum.zacatek_mesice"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.zacatek_mesice"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_zacatek_mesices"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_rok_mesic": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.rok_mesic": {
+			          "Target": {
+			            "Entity": "dim_datum.rok_mesic"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.rok_mesic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_rok_mesics"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_mesic_nazev": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.mesic_nazev": {
+			          "Target": {
+			            "Entity": "dim_datum.mesic_nazev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.mesic_nazev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_mesic_nazevs"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_mesic": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.mesic": {
+			          "Target": {
+			            "Entity": "dim_datum.mesic"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.mesic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_mesics"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_ctvrtleti_popis": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.ctvrtleti_popis": {
+			          "Target": {
+			            "Entity": "dim_datum.ctvrtleti_popis"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.ctvrtleti_popis"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_ctvrtleti_popises"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_ctvrtleti": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.ctvrtleti": {
+			          "Target": {
+			            "Entity": "dim_datum.ctvrtleti"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.ctvrtleti"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_ctvrtletis"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_rok": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.rok": {
+			          "Target": {
+			            "Entity": "dim_datum.rok"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.rok"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_roks"
+			        }
+			      ]
+			    },
+			    "dim_datum_has_datum": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_datum"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_datum": {
+			          "Target": {
+			            "Entity": "dim_datum"
+			          }
+			        },
+			        "dim_datum.datum": {
+			          "Target": {
+			            "Entity": "dim_datum.datum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_datum"
+			            },
+			            "Object": {
+			              "Role": "dim_datum.datum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_data_have_data"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

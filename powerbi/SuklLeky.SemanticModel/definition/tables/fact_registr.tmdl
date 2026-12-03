@@ -1,0 +1,86 @@
+/// Snímek registru léčivých přípravků (DLP) k prosinci 2026. Jeden řádek = jedno balení.
+table fact_registr
+	lineageTag: ccb4d9b3-9597-462f-b85f-283eeb48f13a
+
+	/// Počet balení v registru léčivých přípravků (snímek DLP k prosinci 2026).
+	measure 'Balení v registru' = COUNTROWS ( fact_registr )
+		formatString: #,0
+		displayFolder: 1 Základní agregace
+		lineageTag: 81a0bc89-1950-4d7a-b1f8-65fc5efd3c0f
+
+	/// Počet různých držitelů registrace mezi baleními v registru.
+	measure 'Počet držitelů' = DISTINCTCOUNT ( fact_registr[drzitel_key] )
+		formatString: #,0
+		displayFolder: 1 Základní agregace
+		lineageTag: b410e2e2-05b0-40b7-a374-04c7b67dfdae
+
+	/// Balení v registru, která DLP vede jako dodávaná na trh.
+	measure 'Dodávaná balení' = CALCULATE ( [Balení v registru], fact_registr[je_dodavan] = 1 )
+		formatString: #,0
+		displayFolder: 2 CALCULATE a kontext filtru
+		lineageTag: 44aa167d-6d47-40af-9b4b-892b6617fea7
+
+	/// Kolik procent registrovaných balení se skutečně dodává na trh.
+	measure 'Podíl dodávaných balení' = DIVIDE ( [Dodávaná balení], [Balení v registru] )
+		formatString: 0.0 %
+		displayFolder: 2 CALCULATE a kontext filtru
+		lineageTag: 2e88ce8e-5428-4486-9ff1-b3f7427f5663
+
+	/// Balení v registru, jejichž poslední platné hlášení je přerušení dodávek.
+	measure 'Aktuálně přerušená balení' =
+			CALCULATE (
+				[Balení v registru],
+				dim_pripravek[stav_dodavek] = "Přerušeno"
+			)
+		formatString: #,0
+		displayFolder: 2 CALCULATE a kontext filtru
+		lineageTag: 70d9eb31-fa17-4cb9-8ca0-0b4147cad728
+
+	column datum_snimku
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: ca81c48c-621e-483a-9a43-94e225692bfe
+		summarizeBy: none
+		sourceColumn: datum_snimku
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column kod_sukl
+		dataType: string
+		isHidden
+		lineageTag: 0b44fd86-9a77-4a33-b494-a0030d007179
+		summarizeBy: none
+		sourceColumn: kod_sukl
+
+	column atc_kod
+		dataType: string
+		isHidden
+		lineageTag: 8925bff4-3766-455c-abd5-acb4479e6b5d
+		summarizeBy: none
+		sourceColumn: atc_kod
+
+	column drzitel_key
+		dataType: string
+		isHidden
+		lineageTag: 2851e40b-b962-43ca-955b-3d4cc8bb1285
+		summarizeBy: none
+		sourceColumn: drzitel_key
+
+	column je_dodavan
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c4b15408-fe25-40c6-a5db-10bc6acc3e90
+		summarizeBy: none
+		sourceColumn: je_dodavan
+
+	partition fact_registr = m
+		mode: import
+		source =
+				let
+				    Zdroj = Csv.Document(File.Contents(SlozkaDat & "\fact_registr.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Hlavicky = Table.PromoteHeaders(Zdroj, [PromoteAllScalars = true]),
+				    Typy = Table.TransformColumnTypes(Hlavicky, {{"datum_snimku", type date}, {"kod_sukl", type text}, {"atc_kod", type text}, {"drzitel_key", type text}, {"je_dodavan", Int64.Type}}, "en-US")
+				in
+				    Typy
+

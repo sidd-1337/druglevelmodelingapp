@@ -1,0 +1,52 @@
+/// Držitelé rozhodnutí o registraci. Klíč je zkratka držitele a země.
+table dim_drzitel
+	lineageTag: 34edc9eb-68d5-453a-bb90-2af770edc178
+
+	column drzitel_key
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: bfd2be89-867b-41ce-a141-39a724b2dfb8
+		summarizeBy: none
+		sourceColumn: drzitel_key
+
+	column drzitel_kod
+		dataType: string
+		lineageTag: 64657b2a-3a8c-4cdc-bf9b-086bf700efb2
+		summarizeBy: none
+		sourceColumn: drzitel_kod
+
+	column drzitel_nazev
+		dataType: string
+		lineageTag: f3af025f-0b13-4484-932c-426c288a258f
+		summarizeBy: none
+		sourceColumn: drzitel_nazev
+
+	column zeme_kod
+		dataType: string
+		lineageTag: a22e81f9-ac1e-4924-8985-34059115bf78
+		summarizeBy: none
+		sourceColumn: zeme_kod
+
+	column zeme_nazev
+		dataType: string
+		lineageTag: a521371d-94f4-446f-93f4-3224128c3b08
+		summarizeBy: none
+		sourceColumn: zeme_nazev
+
+	column zdroj
+		dataType: string
+		lineageTag: eb74e735-b7a5-46a7-9ddf-587de769583d
+		summarizeBy: none
+		sourceColumn: zdroj
+
+	partition dim_drzitel = m
+		mode: import
+		source =
+				let
+				    Zdroj = Csv.Document(File.Contents(SlozkaDat & "\dim_drzitel.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Hlavicky = Table.PromoteHeaders(Zdroj, [PromoteAllScalars = true]),
+				    Typy = Table.TransformColumnTypes(Hlavicky, {{"drzitel_key", type text}, {"drzitel_kod", type text}, {"drzitel_nazev", type text}, {"zeme_kod", type text}, {"zeme_nazev", type text}, {"zdroj", type text}}, "en-US")
+				in
+				    Typy
+

@@ -1,0 +1,193 @@
+/// Výdeje z lékáren (LEK-13). Jeden řádek = měsíc, balení a typ výdeje.
+table fact_vydeje
+	lineageTag: 8d262eef-dcc8-4d1c-80e3-7d295275aac5
+
+	/// Počet balení vydaných lékárnami.
+	measure 'Vydaná balení' = SUM ( fact_vydeje[pocet_baleni] )
+		formatString: #,0
+		displayFolder: 1 Základní agregace
+		lineageTag: 3a1bfb26-e869-4528-91a4-102bcba8f852
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	/// Vydaná balení krát konečná cena s DPH. Jen hrazené přípravky, u ostatních SÚKL cenu neuvádí.
+	measure 'Hodnota výdejů Kč' = SUM ( fact_vydeje[hodnota_konecna_kc] )
+		formatString: #,0
+		displayFolder: 1 Základní agregace
+		lineageTag: aaa5b981-a2d3-4e89-a2c1-b555120f32a2
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	/// Vážený průměr konečné ceny: hodnota výdejů dělená počtem balení, u kterých je cena známá.
+	measure 'Průměrná cena za balení Kč' =
+			VAR BaleniSCenou =
+				CALCULATE (
+					[Vydaná balení],
+					NOT ISBLANK ( fact_vydeje[cena_konecna_s_dph] )
+				)
+			RETURN
+				DIVIDE ( [Hodnota výdejů Kč], BaleniSCenou )
+		formatString: #,0.00
+		displayFolder: 2 CALCULATE a kontext filtru
+		lineageTag: ea8e3153-a7bb-439f-b042-f1455e0ffa37
+
+	/// Podíl vybrané ATC skupiny na všech vydaných baleních při zachování ostatních filtrů.
+	measure 'Podíl ATC skupiny na výdejích' =
+			VAR VsechnyAtc =
+				CALCULATE ( [Vydaná balení], REMOVEFILTERS ( dim_atc ) )
+			RETURN
+				DIVIDE ( [Vydaná balení], VsechnyAtc )
+		formatString: 0.0 %
+		displayFolder: 2 CALCULATE a kontext filtru
+		lineageTag: 4219ccf4-39df-451e-ac69-a841f9ea768f
+
+	/// Vydaná balení ve stejném období o rok dříve.
+	measure 'Vydaná balení loni' = CALCULATE ( [Vydaná balení], SAMEPERIODLASTYEAR ( dim_datum[datum] ) )
+		formatString: #,0
+		displayFolder: 3 Časové výpočty
+		lineageTag: ffefc28a-eef4-4d79-95d5-1a815da93ac3
+
+	/// Meziroční změna vydaných balení v procentech.
+	measure 'Vydaná balení meziročně %' =
+			VAR Letos = [Vydaná balení]
+			VAR Loni = [Vydaná balení loni]
+			RETURN
+				IF (
+					NOT ISBLANK ( Letos ) && NOT ISBLANK ( Loni ),
+					DIVIDE ( Letos - Loni, Loni )
+				)
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 3 Časové výpočty
+		lineageTag: 4a7acb12-8f49-420a-b726-9531a05fe5ff
+
+	/// Kumulativní součet vydaných balení od 1. ledna do konce zobrazeného období.
+	measure 'Vydaná balení od začátku roku' = TOTALYTD ( [Vydaná balení], dim_datum[datum] )
+		formatString: #,0
+		displayFolder: 3 Časové výpočty
+		lineageTag: 24c8419f-3793-4b19-83ea-15df6b7b41ff
+
+	/// Průměr měsíčních výdejů za zobrazený měsíc a dva předchozí.
+	measure 'Vydaná balení klouzavý průměr 3M' =
+			VAR PosledniDen = MAX ( dim_datum[datum] )
+			VAR TriMesice =
+				DATESINPERIOD ( dim_datum[datum], PosledniDen, -3, MONTH )
+			RETURN
+				IF (
+					NOT ISBLANK ( [Vydaná balení] ),
+					CALCULATE (
+						AVERAGEX ( VALUES ( dim_datum[rok_mesic] ), [Vydaná balení] ),
+						TriMesice
+					)
+				)
+		formatString: #,0
+		displayFolder: 3 Časové výpočty
+		lineageTag: aa794d2f-bc3a-435c-b72f-7cd5c5823461
+
+	column datum
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 5c5f8475-9b17-4e8d-a3e1-e25afd5a105a
+		summarizeBy: none
+		sourceColumn: datum
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column kod_sukl
+		dataType: string
+		isHidden
+		lineageTag: 280cfb14-33c2-46d9-bb0a-799fc557eca0
+		summarizeBy: none
+		sourceColumn: kod_sukl
+
+	column atc_kod
+		dataType: string
+		isHidden
+		lineageTag: 3ca4d530-a49f-473a-84cd-94a57ae9036e
+		summarizeBy: none
+		sourceColumn: atc_kod
+
+	column drzitel_key
+		dataType: string
+		isHidden
+		lineageTag: 0946ae1b-0b99-4a37-8e08-43c0efdce6de
+		summarizeBy: none
+		sourceColumn: drzitel_key
+
+	/// recept, žádanka nebo volný (výdej bez předpisu s omezením).
+	column typ_vydeje
+		dataType: string
+		lineageTag: 73496c3e-e394-41ce-8cd5-ce64a42456c0
+		summarizeBy: none
+		sourceColumn: typ_vydeje
+
+	/// Ano = přípravek má stanovenou úhradu ze zdravotního pojištění.
+	column hrazeno
+		dataType: string
+		lineageTag: 39a6f3ef-616f-461a-b1e2-7cf6b606ac28
+		summarizeBy: none
+		sourceColumn: hrazeno
+
+	column pocet_baleni
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		lineageTag: d6b1ffea-a853-4754-b523-f2c832f9198f
+		summarizeBy: none
+		sourceColumn: pocet_baleni
+
+	column cena_nakupni_bez_dph
+		dataType: double
+		isHidden
+		lineageTag: cb4872f9-1d38-4d5f-a1ec-f3cf665048e1
+		summarizeBy: none
+		sourceColumn: cena_nakupni_bez_dph
+
+	column cena_konecna_s_dph
+		dataType: double
+		isHidden
+		lineageTag: a139b459-5811-4120-97a9-87e0b5b94ae7
+		summarizeBy: none
+		sourceColumn: cena_konecna_s_dph
+
+	column ddd_na_baleni
+		dataType: double
+		isHidden
+		lineageTag: b943c6a1-4118-4806-a650-2919db3fb4e1
+		summarizeBy: none
+		sourceColumn: ddd_na_baleni
+
+	column hodnota_konecna_kc
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		lineageTag: e6052cce-9098-4832-a16c-7d724990a3cd
+		summarizeBy: none
+		sourceColumn: hodnota_konecna_kc
+
+	column hodnota_nakupni_kc
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		lineageTag: 36136b22-ff89-4f6f-b89f-c73ebedd375e
+		summarizeBy: none
+		sourceColumn: hodnota_nakupni_kc
+
+	column pocet_ddd
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		lineageTag: 16f76601-4d78-438e-98a8-f5afc447837c
+		summarizeBy: none
+		sourceColumn: pocet_ddd
+
+	partition fact_vydeje = m
+		mode: import
+		source =
+				let
+				    Zdroj = Csv.Document(File.Contents(SlozkaDat & "\fact_vydeje.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Hlavicky = Table.PromoteHeaders(Zdroj, [PromoteAllScalars = true]),
+				    Typy = Table.TransformColumnTypes(Hlavicky, {{"datum", type date}, {"kod_sukl", type text}, {"atc_kod", type text}, {"drzitel_key", type text}, {"typ_vydeje", type text}, {"hrazeno", type text}, {"pocet_baleni", Currency.Type}, {"cena_nakupni_bez_dph", type number}, {"cena_konecna_s_dph", type number}, {"ddd_na_baleni", type number}, {"hodnota_konecna_kc", Currency.Type}, {"hodnota_nakupni_kc", Currency.Type}, {"pocet_ddd", Currency.Type}}, "en-US")
+				in
+				    Typy
+

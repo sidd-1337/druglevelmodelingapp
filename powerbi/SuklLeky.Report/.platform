@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SuklLeky"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5034d4ca-a0ca-411d-9327-5957cabadbc5"
+  }
+}

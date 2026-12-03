@@ -1,0 +1,113 @@
+// measures.dax
+// Všechny míry modelu SuklLeky na jednom místě. Stejné definice jsou v souborech
+// SuklLeky.SemanticModel/definition/tables/*.tmdl; tenhle soubor slouží ke čtení a jako
+// záloha pro ruční vložení v Power BI Desktopu (Modelování > Nová míra).
+
+// ======================================================================
+// 1 Základní agregace
+// ======================================================================
+
+// Počet balení vydaných lékárnami.
+// Tabulka: fact_vydeje   Formát: #,0
+Vydaná balení = SUM ( fact_vydeje[pocet_baleni] )
+
+// Vydaná balení krát konečná cena s DPH. Jen hrazené přípravky, u ostatních SÚKL cenu neuvádí.
+// Tabulka: fact_vydeje   Formát: #,0
+Hodnota výdejů Kč = SUM ( fact_vydeje[hodnota_konecna_kc] )
+
+// Počet balení v registru léčivých přípravků (snímek DLP k prosinci 2026).
+// Tabulka: fact_registr   Formát: #,0
+Balení v registru = COUNTROWS ( fact_registr )
+
+// Počet různých držitelů registrace mezi baleními v registru.
+// Tabulka: fact_registr   Formát: #,0
+Počet držitelů = DISTINCTCOUNT ( fact_registr[drzitel_key] )
+
+// ======================================================================
+// 2 CALCULATE a kontext filtru
+// ======================================================================
+
+// Vážený průměr konečné ceny: hodnota výdejů dělená počtem balení, u kterých je cena známá.
+// Tabulka: fact_vydeje   Formát: #,0.00
+Průměrná cena za balení Kč =
+VAR BaleniSCenou =
+    CALCULATE (
+        [Vydaná balení],
+        NOT ISBLANK ( fact_vydeje[cena_konecna_s_dph] )
+    )
+RETURN
+    DIVIDE ( [Hodnota výdejů Kč], BaleniSCenou )
+
+// Podíl vybrané ATC skupiny na všech vydaných baleních při zachování ostatních filtrů.
+// Tabulka: fact_vydeje   Formát: 0.0 %
+Podíl ATC skupiny na výdejích =
+VAR VsechnyAtc =
+    CALCULATE ( [Vydaná balení], REMOVEFILTERS ( dim_atc ) )
+RETURN
+    DIVIDE ( [Vydaná balení], VsechnyAtc )
+
+// Balení v registru, která DLP vede jako dodávaná na trh.
+// Tabulka: fact_registr   Formát: #,0
+Dodávaná balení = CALCULATE ( [Balení v registru], fact_registr[je_dodavan] = 1 )
+
+// Kolik procent registrovaných balení se skutečně dodává na trh.
+// Tabulka: fact_registr   Formát: 0.0 %
+Podíl dodávaných balení = DIVIDE ( [Dodávaná balení], [Balení v registru] )
+
+// Balení v registru, jejichž poslední platné hlášení je přerušení dodávek.
+// Tabulka: fact_registr   Formát: #,0
+Aktuálně přerušená balení =
+CALCULATE (
+    [Balení v registru],
+    dim_pripravek[stav_dodavek] = "Přerušeno"
+)
+
+// Počet nově začatých výpadků dodávek. Opakovaná hlášení přerušení u běžícího výpadku se nepočítají.
+// Tabulka: fact_hlaseni   Formát: #,0
+Počet výpadků = CALCULATE ( COUNTROWS ( fact_hlaseni ), fact_hlaseni[je_zacatek_vypadku] = 1 )
+
+// Průměrný počet dní od začátku výpadku do obnovení nebo ukončení dodávek. Jen ukončené výpadky.
+// Tabulka: fact_hlaseni   Formát: #,0.0
+Průměrná délka výpadku (dny) =
+CALCULATE (
+    AVERAGE ( fact_hlaseni[delka_vypadku_dny] ),
+    fact_hlaseni[je_zacatek_vypadku] = 1
+)
+
+// ======================================================================
+// 3 Časové výpočty
+// ======================================================================
+
+// Vydaná balení ve stejném období o rok dříve.
+// Tabulka: fact_vydeje   Formát: #,0
+Vydaná balení loni = CALCULATE ( [Vydaná balení], SAMEPERIODLASTYEAR ( dim_datum[datum] ) )
+
+// Meziroční změna vydaných balení v procentech.
+// Tabulka: fact_vydeje   Formát: +0.0 %;-0.0 %;0.0 %
+Vydaná balení meziročně % =
+VAR Letos = [Vydaná balení]
+VAR Loni = [Vydaná balení loni]
+RETURN
+    IF (
+        NOT ISBLANK ( Letos ) && NOT ISBLANK ( Loni ),
+        DIVIDE ( Letos - Loni, Loni )
+    )
+
+// Kumulativní součet vydaných balení od 1. ledna do konce zobrazeného období.
+// Tabulka: fact_vydeje   Formát: #,0
+Vydaná balení od začátku roku = TOTALYTD ( [Vydaná balení], dim_datum[datum] )
+
+// Průměr měsíčních výdejů za zobrazený měsíc a dva předchozí.
+// Tabulka: fact_vydeje   Formát: #,0
+Vydaná balení klouzavý průměr 3M =
+VAR PosledniDen = MAX ( dim_datum[datum] )
+VAR TriMesice =
+    DATESINPERIOD ( dim_datum[datum], PosledniDen, -3, MONTH )
+RETURN
+    IF (
+        NOT ISBLANK ( [Vydaná balení] ),
+        CALCULATE (
+            AVERAGEX ( VALUES ( dim_datum[rok_mesic] ), [Vydaná balení] ),
+            TriMesice
+        )
+    )

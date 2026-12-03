@@ -1,0 +1,25 @@
+# Samostatná lokální databáze jen pro ukázku Power BI.
+# Nemá nic společného s aplikací v kořeni repozitáře ani s produkcí.
+# Spuštění:  docker compose -f powerbi/docker-compose.yml up -d
+name: sukl-powerbi
+services:
+  db:
+    image: postgres:16
+    container_name: sukl-powerbi-db
+    environment:
+      POSTGRES_DB: sukl
+      POSTGRES_USER: sukl
+      POSTGRES_PASSWORD: sukl  # jen lokální ukázková data, port je vázaný na 127.0.0.1
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - ./data/raw:/data/raw:ro
+      - ./data/export:/data/export
+      - ./sql:/sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sukl -d sukl"]
+      interval: 5s
+      retries: 10
+volumes:
+  pgdata:

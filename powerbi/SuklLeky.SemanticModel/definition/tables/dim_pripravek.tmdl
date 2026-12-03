@@ -1,0 +1,124 @@
+/// Balení léčivého přípravku (kód SÚKL). Aktuální DLP doplněné o kódy, které jsou jen ve výdejích nebo hlášeních.
+table dim_pripravek
+	lineageTag: 37ba6a1d-e0cd-4ce3-b8a9-dd748a8e4eca
+
+	column kod_sukl
+		dataType: string
+		isKey
+		lineageTag: cbcdcbc2-a677-40b7-bde8-7aa3530baf32
+		summarizeBy: none
+		sourceColumn: kod_sukl
+
+	column nazev
+		dataType: string
+		lineageTag: 1ec2e1a3-306e-4009-9813-807e08cd74fc
+		summarizeBy: none
+		sourceColumn: nazev
+
+	column doplnek
+		dataType: string
+		lineageTag: 36fbb7fb-1b25-4150-beff-3d43d690d316
+		summarizeBy: none
+		sourceColumn: doplnek
+
+	column nazev_plny
+		dataType: string
+		lineageTag: ab0a2f25-8a42-46d9-929f-0586369e11a6
+		summarizeBy: none
+		sourceColumn: nazev_plny
+
+	column sila
+		dataType: string
+		lineageTag: 08d7ea45-03e6-4f9e-a78a-1a975e57952f
+		summarizeBy: none
+		sourceColumn: sila
+
+	column forma_kod
+		dataType: string
+		lineageTag: 44cea1da-3403-44db-95a5-38e2f603fa81
+		summarizeBy: none
+		sourceColumn: forma_kod
+
+	column cesta_kod
+		dataType: string
+		lineageTag: c7e681a0-b9df-454a-9ecd-7b6c7075dfb1
+		summarizeBy: none
+		sourceColumn: cesta_kod
+
+	column atc_kod
+		dataType: string
+		isHidden
+		lineageTag: 7f6522ae-beeb-45cf-932a-02111a9ad369
+		summarizeBy: none
+		sourceColumn: atc_kod
+
+	column drzitel_key
+		dataType: string
+		isHidden
+		lineageTag: 11935e1a-ff16-43c8-b7e0-d452d2b97197
+		summarizeBy: none
+		sourceColumn: drzitel_key
+
+	column stav_registrace_kod
+		dataType: string
+		lineageTag: 96b0cc96-4457-430f-ab1c-e545c0c3a617
+		summarizeBy: none
+		sourceColumn: stav_registrace_kod
+
+	column stav_registrace
+		dataType: string
+		lineageTag: b99b221e-9d77-4502-8e0b-ad21a476a54d
+		summarizeBy: none
+		sourceColumn: stav_registrace
+
+	column zpusob_vydeje_kod
+		dataType: string
+		lineageTag: 16c59547-35b1-487a-81f1-0e334741b3bb
+		summarizeBy: none
+		sourceColumn: zpusob_vydeje_kod
+
+	column zpusob_vydeje
+		dataType: string
+		lineageTag: cab3b97e-e7e8-417a-a61c-0d34815db1da
+		summarizeBy: none
+		sourceColumn: zpusob_vydeje
+
+	/// 1 = DLP uvádí, že je balení dodáváno na trh.
+	column je_dodavan
+		dataType: int64
+		formatString: 0
+		lineageTag: a13eabae-fc3b-452f-abf5-41c377f120c5
+		summarizeBy: none
+		sourceColumn: je_dodavan
+
+	/// Stav podle posledního platného hlášení držitele: Přerušeno, Obnoveno, Zahájeno, Ukončeno, Bez hlášení.
+	column stav_dodavek
+		dataType: string
+		lineageTag: 26801c3f-187b-4efb-8ffd-87d66b3a4d21
+		summarizeBy: none
+		sourceColumn: stav_dodavek
+
+	/// 1 = balení je v aktuálním DLP, 0 = doplněno z výdejů nebo hlášení.
+	column je_v_dlp
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f9309d9-7157-49d8-a040-e782c7ce3433
+		summarizeBy: none
+		sourceColumn: je_v_dlp
+
+	column zdroj
+		dataType: string
+		lineageTag: 1583370a-c98e-47d3-a439-48d7e1005981
+		summarizeBy: none
+		sourceColumn: zdroj
+
+	partition dim_pripravek = m
+		mode: import
+		source =
+				let
+				    Zdroj = Csv.Document(File.Contents(SlozkaDat & "\dim_pripravek.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Hlavicky = Table.PromoteHeaders(Zdroj, [PromoteAllScalars = true]),
+				    Typy = Table.TransformColumnTypes(Hlavicky, {{"kod_sukl", type text}, {"nazev", type text}, {"doplnek", type text}, {"nazev_plny", type text}, {"sila", type text}, {"forma_kod", type text}, {"cesta_kod", type text}, {"atc_kod", type text}, {"drzitel_key", type text}, {"stav_registrace_kod", type text}, {"stav_registrace", type text}, {"zpusob_vydeje_kod", type text}, {"zpusob_vydeje", type text}, {"je_dodavan", Int64.Type}, {"stav_dodavek", type text}, {"je_v_dlp", Int64.Type}, {"zdroj", type text}}, "en-US")
+				in
+				    Typy
+

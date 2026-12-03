@@ -1,0 +1,44 @@
+relationship fact_vydeje_datum__dim_datum
+	fromColumn: fact_vydeje.datum
+	toColumn: dim_datum.datum
+
+relationship fact_vydeje_kod_sukl__dim_pripravek
+	fromColumn: fact_vydeje.kod_sukl
+	toColumn: dim_pripravek.kod_sukl
+
+relationship fact_vydeje_atc_kod__dim_atc
+	fromColumn: fact_vydeje.atc_kod
+	toColumn: dim_atc.atc_kod
+
+relationship fact_vydeje_drzitel_key__dim_drzitel
+	fromColumn: fact_vydeje.drzitel_key
+	toColumn: dim_drzitel.drzitel_key
+
+relationship fact_hlaseni_datum__dim_datum
+	fromColumn: fact_hlaseni.datum
+	toColumn: dim_datum.datum
+
+relationship fact_hlaseni_kod_sukl__dim_pripravek
+	fromColumn: fact_hlaseni.kod_sukl
+	toColumn: dim_pripravek.kod_sukl
+
+relationship fact_hlaseni_atc_kod__dim_atc
+	fromColumn: fact_hlaseni.atc_kod
+	toColumn: dim_atc.atc_kod
+
+relationship fact_hlaseni_drzitel_key__dim_drzitel
+	fromColumn: fact_hlaseni.drzitel_key
+	toColumn: dim_drzitel.drzitel_key
+
+relationship fact_registr_kod_sukl__dim_pripravek
+	fromColumn: fact_registr.kod_sukl
+	toColumn: dim_pripravek.kod_sukl
+
+relationship fact_registr_atc_kod__dim_atc
+	fromColumn: fact_registr.atc_kod
+	toColumn: dim_atc.atc_kod
+
+relationship fact_registr_drzitel_key__dim_drzitel
+	fromColumn: fact_registr.drzitel_key
+	toColumn: dim_drzitel.drzitel_key
+

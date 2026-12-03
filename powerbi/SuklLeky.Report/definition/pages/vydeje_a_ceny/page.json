@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.0.0/schema.json",
+  "name": "vydeje_a_ceny",
+  "displayName": "Výdeje a ceny v čase",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "581837fff84abae014ee",
+      "target": "14c37d6bbdf1ef40be57",
+      "type": "NoFilter"
+    },
+    {
+      "source": "581837fff84abae014ee",
+      "target": "2788e48b0ed36e042f57",
+      "type": "NoFilter"
+    }
+  ]
+}

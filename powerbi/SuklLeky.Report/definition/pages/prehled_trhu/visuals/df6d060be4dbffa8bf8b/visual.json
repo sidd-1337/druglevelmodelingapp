@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "df6d060be4dbffa8bf8b",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 101.43149284253579,
+    "width": 757.79141104294479,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Balení v registru"
+                }
+              },
+              "queryRef": "fact_registr.Balení v registru",
+              "nativeQueryRef": "Balení v registru"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Dodávaná balení"
+                }
+              },
+              "queryRef": "fact_registr.Dodávaná balení",
+              "nativeQueryRef": "Dodávaná balení"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Podíl dodávaných balení"
+                }
+              },
+              "queryRef": "fact_registr.Podíl dodávaných balení",
+              "nativeQueryRef": "Podíl dodávaných balení"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Počet držitelů"
+                }
+              },
+              "queryRef": "fact_registr.Počet držitelů",
+              "nativeQueryRef": "Počet držitelů"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "smallMultiplesHeader": [
+        {
+          "properties": {
+            "displayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "cartesianTrendVisual": [
+        {
+          "properties": {
+            "showDataLabels": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "dataLabelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

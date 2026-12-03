@@ -1,0 +1,119 @@
+/// ATC klasifikace léčiv rozložená do úrovní 1 až 5.
+table dim_atc
+	lineageTag: e1844ca2-2ac3-49e5-9228-30a626f609d5
+
+	column atc_kod
+		dataType: string
+		isKey
+		lineageTag: f3ed8bd9-dbd6-41b1-84b0-5cd562b51809
+		summarizeBy: none
+		sourceColumn: atc_kod
+
+	column atc_nazev
+		dataType: string
+		lineageTag: 3dde7a9f-1bae-4d63-97a3-675045ca49fe
+		summarizeBy: none
+		sourceColumn: atc_nazev
+
+	/// Úroveň kódu v klasifikaci (1 = hlavní skupina, 5 = léčivá látka).
+	column uroven
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ee1f3a0-38c2-4629-b4d3-9b2d15bc1b22
+		summarizeBy: none
+		sourceColumn: uroven
+
+	column atc1_kod
+		dataType: string
+		lineageTag: d24ccd41-836d-4bf2-9b1c-bf9abfabcd6b
+		summarizeBy: none
+		sourceColumn: atc1_kod
+
+	/// Hlavní anatomická skupina, např. N – NERVOVÝ SYSTÉM.
+	column atc1_nazev
+		dataType: string
+		lineageTag: b864ec24-d7c7-4e5a-a94e-03bc73327f2f
+		summarizeBy: none
+		sourceColumn: atc1_nazev
+
+	column atc2_kod
+		dataType: string
+		lineageTag: 0c132ad5-0c5a-40e9-86f4-ac02d9dfb7a4
+		summarizeBy: none
+		sourceColumn: atc2_kod
+
+	column atc2_nazev
+		dataType: string
+		lineageTag: 1a62b536-f2da-4495-a50d-d815e96a3e3e
+		summarizeBy: none
+		sourceColumn: atc2_nazev
+
+	column atc3_kod
+		dataType: string
+		lineageTag: 008f9a32-e7e1-4cf2-856a-2db8000d2dca
+		summarizeBy: none
+		sourceColumn: atc3_kod
+
+	column atc3_nazev
+		dataType: string
+		lineageTag: b07d627d-ca89-40f9-84c1-71025ebe434c
+		summarizeBy: none
+		sourceColumn: atc3_nazev
+
+	column atc4_kod
+		dataType: string
+		lineageTag: 0237cc0e-6453-4a90-929f-79b28948ef40
+		summarizeBy: none
+		sourceColumn: atc4_kod
+
+	column atc4_nazev
+		dataType: string
+		lineageTag: daf5d49c-05f0-496b-bb58-9d0665f24222
+		summarizeBy: none
+		sourceColumn: atc4_nazev
+
+	column atc5_nazev
+		dataType: string
+		lineageTag: 97062ee4-0169-44b7-bde2-0a240ff395b0
+		summarizeBy: none
+		sourceColumn: atc5_nazev
+
+	column zdroj
+		dataType: string
+		lineageTag: 196d22c5-06a9-4c0f-badc-cb6db17ff5e3
+		summarizeBy: none
+		sourceColumn: zdroj
+
+	hierarchy 'ATC hierarchie'
+		lineageTag: 02c7b9e0-75f5-4512-8c74-c3731b845827
+
+		level atc1_nazev
+			lineageTag: 8ffb0f0a-d946-4c8f-931a-33464fd5cb4c
+			column: atc1_nazev
+
+		level atc2_nazev
+			lineageTag: a1dedfa1-5de3-44bf-a33d-6313e6fbf120
+			column: atc2_nazev
+
+		level atc3_nazev
+			lineageTag: fe791286-2571-4ca0-8bc1-7f3e2b224345
+			column: atc3_nazev
+
+		level atc4_nazev
+			lineageTag: ae5d09bf-2b5a-43ce-805b-dcb017456c20
+			column: atc4_nazev
+
+		level atc5_nazev
+			lineageTag: 0d6f55ed-3659-4f33-aa0f-145b8bbb2726
+			column: atc5_nazev
+
+	partition dim_atc = m
+		mode: import
+		source =
+				let
+				    Zdroj = Csv.Document(File.Contents(SlozkaDat & "\dim_atc.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Hlavicky = Table.PromoteHeaders(Zdroj, [PromoteAllScalars = true]),
+				    Typy = Table.TransformColumnTypes(Hlavicky, {{"atc_kod", type text}, {"atc_nazev", type text}, {"uroven", Int64.Type}, {"atc1_kod", type text}, {"atc1_nazev", type text}, {"atc2_kod", type text}, {"atc2_nazev", type text}, {"atc3_kod", type text}, {"atc3_nazev", type text}, {"atc4_kod", type text}, {"atc4_nazev", type text}, {"atc5_nazev", type text}, {"zdroj", type text}}, "en-US")
+				in
+				    Typy
+

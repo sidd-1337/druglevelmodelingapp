@@ -1,0 +1,129 @@
+/// Kalendář po dnech, celé roky 2021–2026. Označený jako tabulka kalendářních dat.
+table dim_datum
+	lineageTag: addc5a30-d323-4f78-904a-74d88cdb0c26
+	dataCategory: Time
+
+	/// Den. Klíč kalendáře, na něj se vážou faktové tabulky.
+	column datum
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 28b478ff-7bb4-4cde-b1b0-76431cfec22a
+		summarizeBy: none
+		sourceColumn: datum
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column rok
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c757209-ac5a-4018-8519-de6265c7b4fd
+		summarizeBy: none
+		sourceColumn: rok
+
+	column ctvrtleti
+		dataType: int64
+		formatString: 0
+		lineageTag: e3811b02-ed49-470a-99a2-22c6c92c3507
+		summarizeBy: none
+		sourceColumn: ctvrtleti
+
+	/// Rok a čtvrtletí, např. 2024 Q3.
+	column ctvrtleti_popis
+		dataType: string
+		lineageTag: 2d47817a-9f17-440a-bbc0-cddf9c01f2a4
+		summarizeBy: none
+		sourceColumn: ctvrtleti_popis
+
+	column mesic
+		dataType: int64
+		formatString: 0
+		lineageTag: ebb1d589-045f-4182-8a46-07dcc84170f6
+		summarizeBy: none
+		sourceColumn: mesic
+
+	column mesic_nazev
+		dataType: string
+		lineageTag: 3ccede57-5cba-41de-b122-b770ee03ae22
+		summarizeBy: none
+		sourceColumn: mesic_nazev
+		sortByColumn: mesic
+
+	/// Rok a měsíc ve tvaru RRRR-MM, vhodné na osu grafu.
+	column rok_mesic
+		dataType: string
+		lineageTag: 16a9cf13-0f76-480d-a3ac-53f628c2eeeb
+		summarizeBy: none
+		sourceColumn: rok_mesic
+
+	column rok_mesic_cislo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ef21ce54-0fdd-4d1e-a547-68cd31b0d202
+		summarizeBy: none
+		sourceColumn: rok_mesic_cislo
+
+	column zacatek_mesice
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: dd51636b-331a-4f61-93f0-2666b1635133
+		summarizeBy: none
+		sourceColumn: zacatek_mesice
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column den
+		dataType: int64
+		formatString: 0
+		lineageTag: 3628abe9-553e-4ca5-a2bb-38be220ae0ff
+		summarizeBy: none
+		sourceColumn: den
+
+	column den_v_tydnu
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f4a333fb-a10c-4c5d-a169-98980eb9f12b
+		summarizeBy: none
+		sourceColumn: den_v_tydnu
+
+	column den_nazev
+		dataType: string
+		lineageTag: 5bdcff1e-bd28-4766-9fae-050c95dd7a8c
+		summarizeBy: none
+		sourceColumn: den_nazev
+		sortByColumn: den_v_tydnu
+
+	column je_vikend
+		dataType: int64
+		formatString: 0
+		lineageTag: 94ea5b5e-00a5-4d8f-9f11-2933fe771cec
+		summarizeBy: none
+		sourceColumn: je_vikend
+
+	hierarchy Kalendář
+		lineageTag: 0e0862b6-68d8-484f-a8fd-4f3984dedbec
+
+		level rok
+			lineageTag: a1a5ec43-84fa-4352-a95e-4f5001cda98d
+			column: rok
+
+		level ctvrtleti_popis
+			lineageTag: 747c8985-0af3-47c5-aa3d-88e81883f290
+			column: ctvrtleti_popis
+
+		level rok_mesic
+			lineageTag: 1c994292-b76e-4265-9a6d-19d626b8df7f
+			column: rok_mesic
+
+	partition dim_datum = m
+		mode: import
+		source =
+				let
+				    Zdroj = Csv.Document(File.Contents(SlozkaDat & "\dim_datum.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Hlavicky = Table.PromoteHeaders(Zdroj, [PromoteAllScalars = true]),
+				    Typy = Table.TransformColumnTypes(Hlavicky, {{"datum", type date}, {"rok", Int64.Type}, {"ctvrtleti", Int64.Type}, {"ctvrtleti_popis", type text}, {"mesic", Int64.Type}, {"mesic_nazev", type text}, {"rok_mesic", type text}, {"rok_mesic_cislo", Int64.Type}, {"zacatek_mesice", type date}, {"den", Int64.Type}, {"den_v_tydnu", Int64.Type}, {"den_nazev", type text}, {"je_vikend", Int64.Type}}, "en-US")
+				in
+				    Typy
+

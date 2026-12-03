@@ -1,0 +1,108 @@
+// kontrolni_dotazy.dax
+// Stejné řezy jako sql/kontrolni_dotazy.sql, spočítané mírami v modelu.
+// Každý dotaz vrací sloupce [kontrola], [klic], [hodnota]. Dotazy jsou oddělené řádkem "// ---".
+// Dají se pustit ručně v Power BI Desktopu (zobrazení Dotaz DAX) nebo najednou skriptem
+// scripts/over_miry.ps1, který je porovná s výsledky SQL.
+
+// --- 01
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok], "v", [Vydaná balení] ),
+    "kontrola", "01 Vydaná balení", "klic", dim_datum[rok] & "", "hodnota", [v]
+)
+
+// --- 02
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok], "v", [Hodnota výdejů Kč] ),
+    "kontrola", "02 Hodnota výdejů Kč", "klic", dim_datum[rok] & "", "hodnota", [v]
+)
+
+// --- 03
+EVALUATE
+ROW ( "kontrola", "03 Balení v registru", "klic", "celkem", "hodnota", [Balení v registru] )
+
+// --- 04
+EVALUATE
+ROW ( "kontrola", "04 Počet držitelů", "klic", "celkem", "hodnota", [Počet držitelů] )
+
+// --- 05
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok], "v", [Průměrná cena za balení Kč] ),
+    "kontrola", "05 Průměrná cena za balení Kč", "klic", dim_datum[rok] & "", "hodnota", [v]
+)
+
+// --- 06
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS (
+        dim_atc[atc1_kod],
+        TREATAS ( { 2025 }, dim_datum[rok] ),
+        "v", [Podíl ATC skupiny na výdejích]
+    ),
+    "kontrola", "06 Podíl ATC skupiny na výdejích", "klic", dim_atc[atc1_kod], "hodnota", [v]
+)
+
+// --- 07
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_atc[atc1_kod], "v", [Dodávaná balení] ),
+    "kontrola", "07 Dodávaná balení", "klic", dim_atc[atc1_kod], "hodnota", [v]
+)
+
+// --- 08
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_atc[atc1_kod], "v", [Podíl dodávaných balení] ),
+    "kontrola", "08 Podíl dodávaných balení", "klic", dim_atc[atc1_kod], "hodnota", [v]
+)
+
+// --- 09
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_atc[atc1_kod], "v", [Aktuálně přerušená balení] ),
+    "kontrola", "09 Aktuálně přerušená balení", "klic", dim_atc[atc1_kod], "hodnota", [v]
+)
+
+// --- 10
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok], "v", [Počet výpadků] ),
+    "kontrola", "10 Počet výpadků", "klic", dim_datum[rok] & "", "hodnota", [v]
+)
+
+// --- 11
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok], "v", [Průměrná délka výpadku (dny)] ),
+    "kontrola", "11 Průměrná délka výpadku (dny)", "klic", dim_datum[rok] & "", "hodnota", [v]
+)
+
+// --- 12
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok_mesic], "v", [Vydaná balení loni] ),
+    "kontrola", "12 Vydaná balení loni", "klic", dim_datum[rok_mesic], "hodnota", [v]
+)
+
+// --- 13
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok_mesic], "v", [Vydaná balení meziročně %] ),
+    "kontrola", "13 Vydaná balení meziročně %", "klic", dim_datum[rok_mesic], "hodnota", [v]
+)
+
+// --- 14
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok_mesic], "v", [Vydaná balení od začátku roku] ),
+    "kontrola", "14 Vydaná balení od začátku roku", "klic", dim_datum[rok_mesic], "hodnota", [v]
+)
+
+// --- 15
+EVALUATE
+SELECTCOLUMNS (
+    SUMMARIZECOLUMNS ( dim_datum[rok_mesic], "v", [Vydaná balení klouzavý průměr 3M] ),
+    "kontrola", "15 Vydaná balení klouzavý průměr 3M", "klic", dim_datum[rok_mesic], "hodnota", [v]
+)

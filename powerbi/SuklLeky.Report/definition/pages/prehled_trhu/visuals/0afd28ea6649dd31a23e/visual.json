@@ -1,0 +1,217 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "0afd28ea6649dd31a23e",
+  "position": {
+    "x": 3.0981067125645438,
+    "y": 456.04130808950083,
+    "z": 4000,
+    "height": 263.95869191049911,
+    "width": 1272.7022375215147,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_drzitel"
+                    }
+                  },
+                  "Property": "drzitel_nazev"
+                }
+              },
+              "queryRef": "dim_drzitel.drzitel_nazev",
+              "nativeQueryRef": "Držitel",
+              "displayName": "Držitel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_drzitel"
+                    }
+                  },
+                  "Property": "zeme_nazev"
+                }
+              },
+              "queryRef": "dim_drzitel.zeme_nazev",
+              "nativeQueryRef": "Země",
+              "displayName": "Země"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Balení v registru"
+                }
+              },
+              "queryRef": "fact_registr.Balení v registru",
+              "nativeQueryRef": "Balení v registru"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Dodávaná balení"
+                }
+              },
+              "queryRef": "fact_registr.Dodávaná balení",
+              "nativeQueryRef": "Dodávaná balení"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_vydeje"
+                    }
+                  },
+                  "Property": "Vydaná balení"
+                }
+              },
+              "queryRef": "fact_vydeje.Vydaná balení",
+              "nativeQueryRef": "Vydaná balení"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_vydeje"
+                  }
+                },
+                "Property": "Vydaná balení"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "4a44acd17f595b174fa3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_drzitel"
+              }
+            },
+            "Property": "drzitel_nazev"
+          }
+        },
+        "type": "TopN",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "subquery",
+              "Expression": {
+                "Subquery": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "d",
+                        "Entity": "dim_drzitel",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "f1",
+                        "Entity": "fact_vydeje",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "d"
+                            }
+                          },
+                          "Property": "drzitel_nazev"
+                        },
+                        "Name": "field"
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 2,
+                        "Expression": {
+                          "Measure": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "f1"
+                              }
+                            },
+                            "Property": "Vydaná balení"
+                          }
+                        }
+                      }
+                    ],
+                    "Top": 10
+                  }
+                }
+              },
+              "Type": 2
+            },
+            {
+              "Name": "d",
+              "Entity": "dim_drzitel",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "d"
+                          }
+                        },
+                        "Property": "drzitel_nazev"
+                      }
+                    }
+                  ],
+                  "Table": {
+                    "SourceRef": {
+                      "Source": "subquery"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

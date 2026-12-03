@@ -1,0 +1,262 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c3f7a9120e4b85d61a07",
+  "position": {
+    "x": 16,
+    "y": 498,
+    "z": 6000,
+    "height": 172,
+    "width": 1248,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_pripravek"
+                    }
+                  },
+                  "Property": "nazev_plny"
+                }
+              },
+              "queryRef": "dim_pripravek.nazev_plny",
+              "nativeQueryRef": "Přípravek",
+              "displayName": "Přípravek"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_drzitel"
+                    }
+                  },
+                  "Property": "drzitel_nazev"
+                }
+              },
+              "queryRef": "dim_drzitel.drzitel_nazev",
+              "nativeQueryRef": "Držitel",
+              "displayName": "Držitel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_atc"
+                    }
+                  },
+                  "Property": "atc5_nazev"
+                }
+              },
+              "queryRef": "dim_atc.atc5_nazev",
+              "nativeQueryRef": "Léčivá látka (ATC 5)",
+              "displayName": "Léčivá látka (ATC 5)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hlaseni"
+                    }
+                  },
+                  "Property": "Počet výpadků"
+                }
+              },
+              "queryRef": "fact_hlaseni.Počet výpadků",
+              "nativeQueryRef": "Počet výpadků"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hlaseni"
+                    }
+                  },
+                  "Property": "Průměrná délka výpadku (dny)"
+                }
+              },
+              "queryRef": "fact_hlaseni.Průměrná délka výpadku (dny)",
+              "nativeQueryRef": "Průměrná délka výpadku (dny)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_hlaseni"
+                  }
+                },
+                "Property": "Počet výpadků"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top 15 přípravků podle počtu výpadků'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f3a1b8c9d0e247156002",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_pripravek"
+              }
+            },
+            "Property": "nazev_plny"
+          }
+        },
+        "type": "TopN",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "subquery",
+              "Expression": {
+                "Subquery": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "d",
+                        "Entity": "dim_pripravek",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "f1",
+                        "Entity": "fact_hlaseni",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "d"
+                            }
+                          },
+                          "Property": "nazev_plny"
+                        },
+                        "Name": "field"
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 2,
+                        "Expression": {
+                          "Measure": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "f1"
+                              }
+                            },
+                            "Property": "Počet výpadků"
+                          }
+                        }
+                      }
+                    ],
+                    "Top": 15
+                  }
+                }
+              },
+              "Type": 2
+            },
+            {
+              "Name": "d",
+              "Entity": "dim_pripravek",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "d"
+                          }
+                        },
+                        "Property": "nazev_plny"
+                      }
+                    }
+                  ],
+                  "Table": {
+                    "SourceRef": {
+                      "Source": "subquery"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+/// Složka s exportovanými CSV soubory (powerbi/data/export). Na jiném počítači stačí změnit tuhle hodnotu.
+expression SlozkaDat = "C:\Users\Admin\projects\druglevelingapp\powerbi\data\export" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: ad534fcb-06b8-4cc1-b6dd-b0c3047d558f
+
+	annotation PBI_ResultType = Text
+

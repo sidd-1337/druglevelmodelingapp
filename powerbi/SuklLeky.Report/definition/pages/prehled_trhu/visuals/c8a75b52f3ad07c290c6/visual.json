@@ -1,0 +1,210 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c8a75b52f3ad07c290c6",
+  "position": {
+    "x": 7.19836400817996,
+    "y": 120.40899795501022,
+    "z": 1000,
+    "height": 324.5807770961145,
+    "width": 739.46830265848678,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_atc"
+                        }
+                      },
+                      "Hierarchy": "ATC hierarchie"
+                    }
+                  },
+                  "Level": "atc1_nazev"
+                }
+              },
+              "queryRef": "dim_atc.ATC hierarchie.atc1_nazev",
+              "nativeQueryRef": "ATC hierarchie atc1_nazev",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_atc"
+                        }
+                      },
+                      "Hierarchy": "ATC hierarchie"
+                    }
+                  },
+                  "Level": "atc2_nazev"
+                }
+              },
+              "queryRef": "dim_atc.ATC hierarchie.atc2_nazev",
+              "nativeQueryRef": "ATC hierarchie atc2_nazev",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_atc"
+                        }
+                      },
+                      "Hierarchy": "ATC hierarchie"
+                    }
+                  },
+                  "Level": "atc3_nazev"
+                }
+              },
+              "queryRef": "dim_atc.ATC hierarchie.atc3_nazev",
+              "nativeQueryRef": "ATC hierarchie atc3_nazev",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_atc"
+                        }
+                      },
+                      "Hierarchy": "ATC hierarchie"
+                    }
+                  },
+                  "Level": "atc4_nazev"
+                }
+              },
+              "queryRef": "dim_atc.ATC hierarchie.atc4_nazev",
+              "nativeQueryRef": "ATC hierarchie atc4_nazev",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_atc"
+                        }
+                      },
+                      "Hierarchy": "ATC hierarchie"
+                    }
+                  },
+                  "Level": "atc5_nazev"
+                }
+              },
+              "queryRef": "dim_atc.ATC hierarchie.atc5_nazev",
+              "nativeQueryRef": "ATC hierarchie atc5_nazev",
+              "active": false
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Balení v registru"
+                }
+              },
+              "queryRef": "fact_registr.Balení v registru",
+              "nativeQueryRef": "Balení v registru"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_registr"
+                    }
+                  },
+                  "Property": "Dodávaná balení"
+                }
+              },
+              "queryRef": "fact_registr.Dodávaná balení",
+              "nativeQueryRef": "Dodávaná balení"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_registr"
+                  }
+                },
+                "Property": "Balení v registru"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Balení v registru a dodávaná balení podle ATC skupiny'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

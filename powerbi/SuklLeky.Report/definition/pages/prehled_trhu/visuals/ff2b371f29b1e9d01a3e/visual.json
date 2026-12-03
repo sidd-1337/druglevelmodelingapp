@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "ff2b371f29b1e9d01a3e",
+  "position": {
+    "x": 757.79690189328744,
+    "y": 0,
+    "z": 3000,
+    "height": 101.61790017211703,
+    "width": 522.34079173838211,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_pripravek"
+                    }
+                  },
+                  "Property": "zpusob_vydeje"
+                }
+              },
+              "queryRef": "dim_pripravek.zpusob_vydeje",
+              "nativeQueryRef": "zpusob_vydeje",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Způsob Výdeje'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Způsob výdeje'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

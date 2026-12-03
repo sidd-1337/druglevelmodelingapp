@@ -1,0 +1,153 @@
+/// Hlášení držitelů o zahájení, přerušení, obnovení a ukončení dodávek. Jeden řádek = jedno hlášení.
+table fact_hlaseni
+	lineageTag: e5ca25af-63a4-49b1-a629-5021f9f8778c
+
+	/// Počet nově začatých výpadků dodávek. Opakovaná hlášení přerušení u běžícího výpadku se nepočítají.
+	measure 'Počet výpadků' = CALCULATE ( COUNTROWS ( fact_hlaseni ), fact_hlaseni[je_zacatek_vypadku] = 1 )
+		formatString: #,0
+		displayFolder: 2 CALCULATE a kontext filtru
+		lineageTag: faad5271-144a-407f-9cb8-84128ac840b2
+
+	/// Průměrný počet dní od začátku výpadku do obnovení nebo ukončení dodávek. Jen ukončené výpadky.
+	measure 'Průměrná délka výpadku (dny)' =
+			CALCULATE (
+				AVERAGE ( fact_hlaseni[delka_vypadku_dny] ),
+				fact_hlaseni[je_zacatek_vypadku] = 1
+			)
+		formatString: #,0.0
+		displayFolder: 2 CALCULATE a kontext filtru
+		lineageTag: 9421b014-f4de-4502-bfa3-386c828d564e
+
+	column hlaseni_id
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 4dc16c2c-1e41-4d45-acb6-1f498fde1c15
+		summarizeBy: none
+		sourceColumn: hlaseni_id
+
+	column datum
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 42fc01ef-c48b-4a1f-b5c7-b0b21d401809
+		summarizeBy: none
+		sourceColumn: datum
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column datum_hlaseni
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 26dfe28f-ba39-4cf5-bd15-46bc8015bada
+		summarizeBy: none
+		sourceColumn: datum_hlaseni
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column kod_sukl
+		dataType: string
+		isHidden
+		lineageTag: a1e93ef9-6c78-4763-a714-d4b10add70b9
+		summarizeBy: none
+		sourceColumn: kod_sukl
+
+	column atc_kod
+		dataType: string
+		isHidden
+		lineageTag: 72312315-2d8b-42b2-80f7-4c30d096199b
+		summarizeBy: none
+		sourceColumn: atc_kod
+
+	column drzitel_key
+		dataType: string
+		isHidden
+		lineageTag: 8dd67a85-fcf4-44a9-aa86-393234d376c9
+		summarizeBy: none
+		sourceColumn: drzitel_key
+
+	column typ_oznameni
+		dataType: string
+		lineageTag: 98269e07-2353-4057-8527-586754802a53
+		summarizeBy: none
+		sourceColumn: typ_oznameni
+
+	column duvod_skupina
+		dataType: string
+		lineageTag: 86eba04e-8e44-4818-949b-ac412cc06265
+		summarizeBy: none
+		sourceColumn: duvod_skupina
+
+	column duvod_text
+		dataType: string
+		lineageTag: 0213be85-298a-456b-93b4-e2654a6d0609
+		summarizeBy: none
+		sourceColumn: duvod_text
+
+	column ma_nahradu
+		dataType: int64
+		formatString: 0
+		lineageTag: d7694000-c768-4621-9692-2ba09289b919
+		summarizeBy: none
+		sourceColumn: ma_nahradu
+
+	column termin_obnoveni
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 9660ef31-6c02-4a3f-8e10-305123397bca
+		summarizeBy: none
+		sourceColumn: termin_obnoveni
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// 1 = přerušení, které začíná nový výpadek (nenavazuje na jiné přerušení).
+	column je_zacatek_vypadku
+		dataType: int64
+		formatString: 0
+		lineageTag: 4268709c-33d0-4115-8f59-1ad30c249957
+		summarizeBy: none
+		sourceColumn: je_zacatek_vypadku
+
+	column datum_konce_vypadku
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 5529002f-6cef-415c-8022-83051fa5f566
+		summarizeBy: none
+		sourceColumn: datum_konce_vypadku
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column delka_vypadku_dny
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d5243694-603a-4099-a643-2b95c2826e31
+		summarizeBy: none
+		sourceColumn: delka_vypadku_dny
+
+	column zpozdeni_hlaseni_dny
+		dataType: int64
+		formatString: 0
+		lineageTag: cae6a4d3-9f09-4968-a559-cec68944657e
+		summarizeBy: none
+		sourceColumn: zpozdeni_hlaseni_dny
+
+	/// 1 = hlášení začne platit až po datu, ke kterému jsou data stažena.
+	column je_budouci
+		dataType: int64
+		formatString: 0
+		lineageTag: ab25782d-7f4e-4dca-bbf1-8d936d4b75ec
+		summarizeBy: none
+		sourceColumn: je_budouci
+
+	partition fact_hlaseni = m
+		mode: import
+		source =
+				let
+				    Zdroj = Csv.Document(File.Contents(SlozkaDat & "\fact_hlaseni.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Hlavicky = Table.PromoteHeaders(Zdroj, [PromoteAllScalars = true]),
+				    Typy = Table.TransformColumnTypes(Hlavicky, {{"hlaseni_id", Int64.Type}, {"datum", type date}, {"datum_hlaseni", type date}, {"kod_sukl", type text}, {"atc_kod", type text}, {"drzitel_key", type text}, {"typ_oznameni", type text}, {"duvod_skupina", type text}, {"duvod_text", type text}, {"ma_nahradu", Int64.Type}, {"termin_obnoveni", type date}, {"je_zacatek_vypadku", Int64.Type}, {"datum_konce_vypadku", type date}, {"delka_vypadku_dny", Int64.Type}, {"zpozdeni_hlaseni_dny", Int64.Type}, {"je_budouci", Int64.Type}}, "en-US")
+				in
+				    Typy
+
